@@ -1,7 +1,7 @@
 
 # Data Cleaning & Reporting Automation
 
-An automated Python workflow that cleans raw sales data and generates a report — built as an internship project.
+An automated Python workflow that cleans raw sales data and generates a report .
 
 ## Overview
 
