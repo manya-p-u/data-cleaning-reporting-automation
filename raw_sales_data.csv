@@ -1,0 +1,1261 @@
+OrderID,OrderDate,CustomerName,Region,ProductCategory,Product,Quantity,UnitPrice,TotalAmount,PaymentMethod
+1366,2024-01-03,Rahul Menon, West,clothing,Cotton T-Shirt,9.0,0.0,27337.23,Cash
+1351,2024-04-25,Divya Gupta,South,Electronics,Bluetooth Speaker,6.0,908.05,5448.3,cash
+1320,2024-05-04,Pooja Gupta,East,Clothing,Denim Jeans,3.0,2925.7,8777.1,CASH
+1836,2024-10-06,  Priya Sharma  ,West,Stationery,Stapler,2.0,2845.85,,debit card
+1954,2024-04-17,Vivaan Sharma,North ,FURNITURE,Office Chair,4.0,2587.33,10349.32,CASH
+1379,2024-04-04,Priya Patel,East,ELECTRONICS,USB Cable,1.0,4455.07,4455.07,Net Banking
+1260,2024-08-22,Meera Joshi,SOUTH,Stationery,Sketch Pens,1.0,728.15,728.15,net banking
+1681,2024-02-28,Sneha Kumar,North,stationery,Notebook Pack,1.0,2661.1,2661.1,Credit Card
+1884,2024-02-20,,West,groceries,Wheat Flour 5kg,1.0,1435.69,1435.69, Net Banking
+2080,2024-07-19,Pooja Singh, North,FURNITURE,Study Table,,3531.36,7062.72,Net Banking
+2130,2024-06-08,  Meera Sharma  ,South, Stationery,Notebook Pack,6.0,2176.27,13057.62,CREDIT CARD
+1087,2024-10-19,Vivaan Patel,North ,furniture,Study Table,6.0,4575.78,27454.68,Net Banking
+2167,2024-10-08,Pooja Nair,South,Clothing,Sports Shoes,5.0,4006.49,20032.45,UPI
+1486,2024-03-14,Pooja Iyer, West,Electronics,Wireless Mouse,9.0,1216.16,10945.44,Net Banking
+1548,2024-02-09,Karan Menon,east,Stationery,Sketch Pens,3.0,,7842.54,CASH
+1674,2024-06-17,Sneha Sharma,EAST, Clothing ,Denim Jeans,3.0,958.72,2876.16,Debit Card
+1679,2024-04-20,Priya Singh,EAST, Clothing ,Denim Jeans,5.0,2250.18,11250.9,credit card
+1698,2024-10-04,Neha Sharma, North, Electronics,LED Monitor,1.0,4573.38,4573.38,Cash
+1145,2024-03-14,Karan Joshi,SOUTH,FURNITURE,Office Chair,7.0,2649.56,18546.92,Cash
+1384,2024-10-06,Priya Patel,North ,stationery,File Folder,5.0,393.5,1967.5,
+2010,2024-05-08,Meera Verma,east,electronics,Laptop Stand,1.0,1493.31,1493.31,upi
+1981,2024-04-08,  Pooja Verma  ,EAST,Clothing,Winter Jacket,,2255.02,6765.06,net banking
+1295,02-05-2024,Divya Menon, South ,clothing,Sports Shoes,6.0,2166.63,12999.78, Net Banking
+1760,2024-05-02,Priya Kumar,EAST,stationery,Stapler,9.0,4343.41,39090.69,Credit Card
+1064,2024-06-21,Meera Rao,south, Clothing ,Cotton T-Shirt,5.0,975.87,4879.35,Cash
+1650,2024-06-06,Aarav Singh,EAST, Stationery,File Folder,2.0,1252.58,2505.16,Credit Card
+1357,08-04-2024,Sneha Nair,East,Furniture,Sofa Set,8.0,833.6,6668.8,credit card
+1475,2024-08-07,Kabir Verma, South ,stationery,Notebook Pack,-9.0,2311.25,20801.25,CREDIT CARD
+1727,2024-01-29,  Arjun Patel  ,West,electronics,Bluetooth Speaker,6.0,1282.27,7693.62,CASH
+2147,2024-08-08,Neha Gupta, West,groceries,Wheat Flour 5kg,7.0,562.84,3939.88,debit card
+2110,23-06-2024,Divya Sharma,south,ELECTRONICS,LED Monitor,8.0,2988.39,23907.12,Net Banking
+1379,2024-04-04,Priya Patel,East,ELECTRONICS,USB Cable,1.0,4455.07,4455.07,Net Banking
+1444,2024-07-14,Vivaan Rao,south,furniture,Bookshelf,3.0,4049.94,12149.82,Debit Card
+1302,2024-04-24,Divya Joshi,south,FURNITURE,Bookshelf,4.0,636.15,2544.6,
+1214,2024-06-25,Priya Singh,West,clothing,Formal Shirt,6.0,4277.97,25667.82,
+1120,26-03-2024,Neha Nair,west, Electronics,Wireless Mouse,4.0,1762.78,7051.12,Credit Card
+1438,2024-02-07,Karan Kumar,south,Stationery,Ball Pen Set,8.0,2013.94,16111.52,Net Banking
+1270,2024-04-21,  Pooja Iyer  ,west,Stationery,Stapler,7.0,212.41,1486.87,CREDIT CARD
+1391,2024-07-06,Aarav Iyer,West,Groceries,Tea Powder 250g,3.0,0.0,10049.25,CASH
+1618,2024-07-21,Rohan Kumar,west,clothing,Cotton T-Shirt,9.0,2640.27,23762.43,CREDIT CARD
+1155,2024-08-13,Sneha Reddy,,Electronics,Laptop Stand,4.0,1550.49,,upi
+2005,2024-06-22,Sneha Rao,East,electronics,USB Cable,9.0,93.63,842.67,credit card
+2118,2024-09-15,Kabir Nair,NORTH,furniture,Sofa Set,2.0,2847.61,5695.22,UPI
+1168,2024-08-29,Aarav Rao, West,FURNITURE,Bed Frame,8.0,2334.31,18674.48,net banking
+1799,2024-08-27,Rahul Joshi,east,groceries,Sugar 1kg,1.0,2095.31,2095.31,upi
+1228,2024-04-18,Isha Rao,East,stationery,Sketch Pens,3.0,927.0,2781.0,CASH
+2010,2024-05-08,Meera Verma,east,electronics,Laptop Stand,1.0,1493.31,1493.31,upi
+1306,2024-06-04,Anaya Kumar,East,Stationery,Stapler,9.0,2701.5,24313.5,Debit Card
+2184,2024-07-21,Anaya Rao, South , Clothing ,Denim Jeans,8.0,1669.64,13357.12,credit card
+2174,2024-07-02,Arjun Reddy,west,ELECTRONICS,LED Monitor,3.0,2127.29,6381.87,Debit Card
+1058,2024-08-01,  Aditya Singh  ,north,Electronics,USB Cable,7.0,2679.77,18758.39,upi
+1125,2024-07-01,Karan Gupta,west,groceries,Tea Powder 250g,3.0,850.28,2550.84, Net Banking
+1473,2024-06-15,Anaya Verma,,Furniture,Sofa Set,4.0,4617.09,18468.36,Net Banking
+1161,2024-10-13,  Anaya Patel  ,east,groceries,Tea Powder 250g,3.0,2843.98,8531.94,Debit Card
+1593,2024-06-25,Kabir Joshi, North,ELECTRONICS,Wireless Mouse,1.0,4895.65,4895.65,Cash
+1561,2024-01-26,Vivaan Kumar,SOUTH,Stationery,File Folder,6.0,1651.04,9906.24,Credit Card
+1326,2024-05-07,Neha Sharma,west,groceries,Tea Powder 250g,4.0,4410.82,17643.28,Debit Card
+2114,2024-05-24,Priya Iyer,East,Furniture,Study Table,2.0,2265.33,4530.66,Credit Card
+1200,2024-07-31,Aditya Joshi,EAST,groceries,Basmati Rice 5kg,8.0,2496.35,19970.8,debit card
+1416,2024-02-06,Priya Sharma, West, Electronics,USB Cable,3.0,742.94,2228.82,cash
+1644,2024-06-16,Sneha Nair,North,furniture,Bookshelf,5.0,3847.81,19239.05,Debit Card
+1129,2024-01-08,Isha Rao,EAST,furniture,Sofa Set,-4.0,4549.71,18198.84,credit card
+1286,2024-01-20,Rahul Nair,EAST,FURNITURE,Bookshelf,9.0,505.73,4551.57,CASH
+1147,2024-07-26,Meera Singh,North ,furniture,Office Chair,1.0,1222.51,1222.51,debit card
+1626,2024-07-04,  Rohan Sharma  ,East, Clothing ,Formal Shirt,6.0,1894.65,11367.9, Net Banking
+2034,2024-09-27,Anaya Iyer,east, Electronics,Laptop Stand,3.0,4792.01,14376.03,Credit Card
+1117,2024-06-29,Rahul Joshi, West,clothing,Denim Jeans,8.0,4608.2,36865.6,CASH
+1683,18-02-2024,Rahul Sharma,SOUTH,Electronics,LED Monitor,4.0,1320.57,,upi
+1501,2024-07-15,Meera Reddy,East, Clothing ,Cotton T-Shirt,4.0,3036.06,12144.24,upi
+1852,2024-06-14,Karan Sharma,South,Furniture,Sofa Set,8.0,4698.59,37588.72,Credit Card
+1654,2024-04-11,Sneha Iyer,, Stationery,File Folder,6.0,4646.11,27876.66,Credit Card
+2030,2024-09-17,Pooja Sharma,north,electronics,Bluetooth Speaker,2.0,704.11,1408.22,net banking
+1226,2024-05-01,Neha Rao,, Clothing ,Sports Shoes,5.0,4781.8,23909.0, Net Banking
+1435,2024-07-05,Rohan Kumar,South, Stationery,Notebook Pack,1.0,2331.45,2331.45,upi
+1888,2024-02-16,Divya Joshi,south,Furniture,Office Chair,-7.0,4169.58,29187.06,upi
+1406,2024-04-07,Vivaan Reddy, West,furniture,Bookshelf,8.0,2795.7,22365.6,cash
+1236,2024-01-30,Aarav Singh, South ,Clothing,Formal Shirt,7.0,0.0,1880.2,Debit Card
+1526,2024-09-04,Meera Iyer,east,ELECTRONICS,Laptop Stand,4.0,2594.42,10377.68,net banking
+1451,,Vivaan Rao,south,stationery,File Folder,1.0,2541.56,2541.56,Cash
+1599,2024-10-24,Neha Sharma,east,Electronics,LED Monitor,,2230.99,17847.92,Credit Card
+2038,2024-02-24,Aarav Gupta, South ,FURNITURE,Study Table,1.0,2372.95,2372.95,
+1081,2024-06-10,Divya Iyer,west, Stationery,Sketch Pens,1.0,175.66,175.66,Debit Card
+2107,2024-07-06,Aarav Gupta,EAST, Clothing ,Cotton T-Shirt,3.0,2429.07,,credit card
+1378,2024-07-05,  Pooja Verma  ,east,Stationery,Sketch Pens,4.0,,9039.56,net banking
+2049,2024-06-03,Karan Joshi,east, Clothing ,Winter Jacket,5.0,4666.78,23333.9,UPI
+1043,01-01-2024,Priya Joshi,west,Stationery,Ball Pen Set,3.0,0.0,8813.04,Debit Card
+2197,2024-04-25,Kabir Singh,,Stationery,Stapler,8.0,1733.54,13868.32,CASH
+1765,2024-06-23,Meera Kumar,EAST,ELECTRONICS,USB Cable,7.0,1508.84,10561.88,Net Banking
+1779,2024-03-02,Meera Patel,North ,Stationery,File Folder,6.0,2171.89,13031.34,upi
+1648,2024-05-18,Priya Joshi,North,Groceries,Wheat Flour 5kg,9.0,1942.07,17478.63,upi
+1985,,Arjun Nair,NORTH,stationery,Notebook Pack,2.0,1749.93,3499.86,upi
+1288,04-09-2024,Pooja Gupta,south,Stationery,Sketch Pens,6.0,3144.76,18868.56,Cash
+2191,2024-01-17,Arjun Sharma,, Clothing ,Winter Jacket,5.0,3837.09,19185.45,Debit Card
+1361,2024-10-14,  Vivaan Sharma  ,north,stationery,Stapler,4.0,2095.2,8380.8,Cash
+1991,2024-04-14,Anaya Kumar,West, Stationery,Ball Pen Set,6.0,3787.72,22726.32,UPI
+1983,2024-01-23,Isha Gupta,North ,GROCERIES,Basmati Rice 5kg,9.0,,13659.12,Debit Card
+2152,2024-06-10,  Rohan Patel  ,east,furniture,Bed Frame,9.0,2528.74,22758.66,Credit Card
+1267,,Priya Sharma,East,GROCERIES,Tea Powder 250g,1.0,998.39,998.39,debit card
+1255,2024-06-05,Rahul Kumar,West, Stationery,Sketch Pens,2.0,3036.29,6072.58,CASH
+1089,2024-07-08,,NORTH,Furniture,Sofa Set,2.0,873.1,1746.2,Debit Card
+1054,2024-03-09,Divya Sharma,south,Stationery,File Folder,2.0,3122.99,6245.98,credit card
+1062,,Sneha Nair,south,electronics,Laptop Stand,4.0,4261.55,17046.2,net banking
+1202,15-10-2024,Neha Menon,west,electronics,Laptop Stand,4.0,3709.51,14838.04,CASH
+1153,,Rohan Kumar, South ,Groceries,Sugar 1kg,9.0,4117.94,37061.46,upi
+1421,2024-06-16,Kabir Verma,SOUTH,Electronics,Laptop Stand,3.0,913.33,2739.99, Net Banking
+2017,2024-04-24,Meera Kumar, North,clothing,Formal Shirt,2.0,348.09,696.18,upi
+1771,2024-03-26,Neha Reddy,south,stationery,Sketch Pens,2.0,76.31,152.62,net banking
+1225,07-03-2024,Vivaan Gupta,NORTH, Electronics,LED Monitor,4.0,541.55,2166.2, Net Banking
+1018,2024-01-09,Pooja Menon,NORTH, Electronics,LED Monitor,9.0,1778.59,16007.31,net banking
+1077,2024-01-17,Kabir Verma,East, Clothing ,Denim Jeans,3.0,1278.72,3836.16,debit card
+1397,26-01-2024,Anaya Menon,EAST,Electronics,Laptop Stand,9.0,357.08,3213.72,debit card
+1629,2024-06-13,Karan Iyer,east,stationery,Notebook Pack,1.0,,2896.6,Net Banking
+1154,2024-09-04,Priya Singh,East,stationery,File Folder,1.0,4218.06,4218.06,net banking
+1758,2024-06-04,Meera Menon,South,furniture,Bed Frame,7.0,4813.39,33693.73,credit card
+1066,2024-09-29,Aditya Gupta,west, Stationery,Ball Pen Set,9.0,2998.41,26985.69,CREDIT CARD
+1563,30-07-2024,Meera Singh,West,Groceries,Tea Powder 250g,2.0,0.0,2680.68,
+1003,2024-05-10,  Pooja Kumar  ,East,Clothing,Winter Jacket,5.0,3057.35,15286.75,UPI
+1947,2024-07-19,Sneha Iyer,North ,GROCERIES,Sugar 1kg,9.0,2304.05,20736.45,upi
+2125,2024-07-15,Vivaan Gupta,East,stationery,Ball Pen Set,9.0,1732.48,15592.32,CASH
+1108,2024-09-25,Kabir Kumar, North, Clothing ,Winter Jacket,9.0,4653.95,41885.55,CASH
+2106,2024-05-14,Priya Reddy,North,Groceries,Cooking Oil 1L,9.0,599.93,5399.37,upi
+1924,2024-05-01,  Anaya Gupta  ,,stationery,File Folder,9.0,1750.48,15754.32,Cash
+1963,2024-10-12,Divya Singh, South ,GROCERIES,Tea Powder 250g,2.0,237.79,475.58,UPI
+1944,2024-01-27,  Pooja Gupta  , West,electronics,Bluetooth Speaker,2.0,1284.41,2568.82,CASH
+1672,2024-03-08,Rahul Sharma, West,FURNITURE,Bed Frame,4.0,1179.1,4716.4,Debit Card
+1352,2024-03-10,Divya Gupta, North,GROCERIES,Basmati Rice 5kg,1.0,273.98,273.98,CREDIT CARD
+1408,2024-09-22,Kabir Iyer,EAST,clothing,Denim Jeans,3.0,303.19,909.57,Net Banking
+2044,2024-07-10,Karan Gupta,South,Groceries,Sugar 1kg,7.0,1504.76,10533.32,debit card
+1130,2024-08-18,Rahul Singh,North, Stationery,Stapler,9.0,3329.98,29969.82,UPI
+1272,05-09-2024,Neha Kumar,North,groceries,Tea Powder 250g,6.0,1842.77,11056.62, Net Banking
+2135,2024-06-04,Rahul Gupta, West,FURNITURE,Bookshelf,5.0,388.34,1941.7,Credit Card
+1890,2024-08-07,  Priya Patel  ,North ,ELECTRONICS,USB Cable,2.0,268.26,536.52,CASH
+1542,2024-10-19,Anaya Reddy,West,electronics,Laptop Stand,8.0,2539.23,20313.84,Credit Card
+1670,2024-01-26,Arjun Gupta,EAST,FURNITURE,Bookshelf,-2.0,3164.64,6329.28,UPI
+1743,2024-08-23,  Aarav Sharma  ,,FURNITURE,Office Chair,7.0,3334.34,23340.38,CREDIT CARD
+1709,2024-05-28,Pooja Iyer,West, Clothing ,Formal Shirt,6.0,56.36,338.16,Credit Card
+1543,2024-07-03,Anaya Iyer,south,ELECTRONICS,USB Cable,9.0,1744.02,15696.18,debit card
+1224,2024-05-05,Isha Rao,North ,stationery,Notebook Pack,1.0,551.24,551.24,upi
+1687,2024-04-26,Neha Iyer,North,GROCERIES,Basmati Rice 5kg,3.0,2805.58,8416.74,Cash
+1907,2024-10-07,Karan Reddy,east,Stationery,Stapler,2.0,3906.38,7812.76,upi
+1746,2024-05-06,Divya Nair,NORTH,ELECTRONICS,Wireless Mouse,5.0,1094.48,5472.4,credit card
+1822,2024-09-06,Pooja Nair,west,FURNITURE,Sofa Set,4.0,1651.26,6605.04,credit card
+1300,2024-08-01,Anaya Patel,South,ELECTRONICS,Laptop Stand,9.0,843.81,7594.29,Credit Card
+1354,24-08-2024,Meera Menon,East, Stationery,Stapler,6.0,1112.74,6676.44,net banking
+1212,2024-01-28,Karan Patel,East,ELECTRONICS,Laptop Stand,4.0,1953.33,7813.32,upi
+1690,2024-04-13,Isha Nair,EAST,groceries,Tea Powder 250g,6.0,4936.15,29616.9,credit card
+1381,07-10-2024,Sneha Joshi, South ,Furniture,Bed Frame,8.0,1652.91,13223.28,upi
+2127,2024-08-06,Meera Singh,North ,electronics,Bluetooth Speaker,4.0,1777.52,7110.08,Debit Card
+1613,2024-01-18,  Isha Nair  ,North , Electronics,Wireless Mouse,1.0,1620.58,1620.58,Credit Card
+1559,03-08-2024,Isha Menon,east,Electronics,Laptop Stand,1.0,1404.03,1404.03, Net Banking
+1301,2024-05-13,  Vivaan Gupta  ,east,Stationery,Notebook Pack,2.0,1519.09,3038.18,net banking
+1237,2024-06-12,  Aditya Sharma  , West,Stationery,File Folder,3.0,3087.34,9262.02,credit card
+1173,2024-04-23,Neha Joshi, North,Furniture,Office Chair,6.0,1405.27,,CASH
+1917,25-02-2024,Pooja Verma,West,groceries,Basmati Rice 5kg,7.0,3608.1,25256.7,credit card
+1464,2024-03-08,Priya Iyer,North, Electronics,Bluetooth Speaker,2.0,2164.17,4328.34,net banking
+1144,2024-02-21,Vivaan Reddy,north,groceries,Tea Powder 250g,3.0,2925.61,8776.83,cash
+1897,2024-10-08,  Rohan Nair  , South ,Clothing,Cotton T-Shirt,,4611.1,41499.9,
+1701,2024-09-19,Vivaan Singh,East, Stationery,Stapler,,4259.07,4259.07,upi
+1705,2024-01-09,Meera Rao,east,ELECTRONICS,Laptop Stand,9.0,999.77,8997.93,upi
+1712,2024-06-08,Rohan Kumar,East, Electronics,Wireless Mouse,6.0,2390.75,14344.5,Cash
+2096,2024-02-03,  Pooja Rao  ,east,groceries,Basmati Rice 5kg,3.0,4934.64,14803.92,Net Banking
+1656,15-06-2024,Divya Kumar,EAST,Groceries,Tea Powder 250g,2.0,3560.18,7120.36,Credit Card
+2195,2024-04-22,Pooja Singh,West, Clothing ,Cotton T-Shirt,5.0,4718.66,23593.3,cash
+2013,2024-01-10,Karan Joshi,SOUTH,Furniture,Study Table,5.0,1555.34,7776.7,CREDIT CARD
+1702,2024-09-16,Divya Rao,south,Electronics,Laptop Stand,7.0,1668.36,11678.52,Debit Card
+1566,2024-02-26,Aarav Patel,North , Electronics,Wireless Mouse,1.0,1825.7,1825.7,net banking
+1387,18-04-2024,Vivaan Gupta,NORTH,groceries,Basmati Rice 5kg,,3242.27,12969.08,UPI
+1829,2024-06-23,Rahul Patel, West,stationery,Sketch Pens,2.0,71.58,143.16, Net Banking
+1515,2024-01-31,Isha Singh,west,Furniture,Study Table,7.0,1517.4,10621.8,Debit Card
+2032,2024-03-23,Priya Joshi, North,furniture,Bookshelf,2.0,275.47,550.94, Net Banking
+2048,2024-06-06,  Meera Patel  ,NORTH,Clothing,Cotton T-Shirt,5.0,173.14,865.7,Credit Card
+1026,2024-02-27,Sneha Rao,south,clothing,Cotton T-Shirt,6.0,1288.74,7732.44, Net Banking
+2044,2024-07-10,Karan Gupta,South,Groceries,Sugar 1kg,7.0,1504.76,10533.32,debit card
+1258,2024-10-08,  Neha Verma  , North,Groceries,Sugar 1kg,1.0,4656.5,4656.5,CREDIT CARD
+2155,2024-10-25,Vivaan Sharma,West,clothing,Winter Jacket,2.0,2886.98,5773.96,UPI
+2134,2024-05-13,Karan Kumar,East,groceries,Basmati Rice 5kg,1.0,313.98,313.98,Net Banking
+1519,2024-07-07,Priya Singh,North , Stationery,File Folder,7.0,721.52,5050.64,net banking
+2055,2024-05-24,Priya Sharma,south, Clothing ,Cotton T-Shirt,2.0,2342.43,,net banking
+1579,2024-09-18,Neha Sharma, South , Electronics,LED Monitor,2.0,507.96,1015.92,upi
+1409,2024-02-14,Isha Gupta,East,FURNITURE,Bed Frame,8.0,2890.64,23125.12,upi
+1373,2024-10-11,Rahul Gupta, West,furniture,Sofa Set,3.0,2447.74,7343.22,
+1553,2024-07-04,Vivaan Iyer,NORTH,GROCERIES,Cooking Oil 1L,2.0,669.89,1339.78,net banking
+1694,2024-06-29,Priya Iyer, West,groceries,Cooking Oil 1L,,2659.38,10637.52, Net Banking
+1803,2024-09-15,Isha Joshi,,ELECTRONICS,Wireless Mouse,6.0,2044.31,12265.86,Cash
+1625,2024-07-26,Meera Joshi,north,electronics,LED Monitor,8.0,2639.63,21117.04,cash
+1734,2024-05-23,Meera Iyer,East,stationery,Sketch Pens,2.0,636.39,1272.78,debit card
+1318,2024-03-01,Kabir Menon, West, Stationery,Sketch Pens,3.0,4988.26,14964.78,UPI
+1246,2024-01-11,Meera Joshi,North,clothing,Sports Shoes,1.0,3396.74,3396.74,Credit Card
+1102,12-03-2024,Priya Menon,North , Stationery,Ball Pen Set,4.0,4197.24,16788.96,UPI
+1191,2024-02-12,Anaya Rao,North,Electronics,Laptop Stand,9.0,3968.91,35720.19,debit card
+2007,2024-08-30,Aditya Joshi,East, Clothing ,Denim Jeans,6.0,2719.93,16319.58,debit card
+1722,2024-05-03,Vivaan Iyer,,stationery,Sketch Pens,-3.0,928.18,2784.54,debit card
+1720,2024-07-26,Rahul Rao,East,Electronics,Wireless Mouse,4.0,1360.02,5440.08,Cash
+1847,2024-07-27,Arjun Verma, West,FURNITURE,Sofa Set,5.0,579.08,2895.4,cash
+1178,2024-04-21,Kabir Verma,west,furniture,Sofa Set,9.0,2793.42,25140.78,cash
+1413,06-01-2024,Divya Singh,south,Groceries,Basmati Rice 5kg,8.0,1611.05,12888.4,Cash
+1595,2024-01-07,Karan Joshi,north, Electronics,Bluetooth Speaker,-7.0,3890.57,27233.99,Cash
+1649,2024-03-17,Meera Iyer,south,stationery,File Folder,5.0,1944.51,9722.55,
+1172,2024-09-14,  Anaya Menon  , North,furniture,Study Table,,2455.78,14734.68,UPI
+1448,2024-10-04,Aditya Singh,SOUTH,Furniture,Office Chair,3.0,,9578.37,credit card
+2031,2024-08-17,  Aditya Patel  , West,stationery,Ball Pen Set,6.0,290.32,1741.92,credit card
+1263,08-02-2024,Aditya Sharma,west,stationery,Ball Pen Set,1.0,855.36,855.36,UPI
+1523,2024-08-17,Vivaan Joshi,North ,Furniture,Sofa Set,2.0,1592.68,3185.36,
+1545,2024-09-11,Neha Patel,SOUTH,Clothing,Cotton T-Shirt,6.0,2932.08,17592.48, Net Banking
+1844,2024-04-15,Arjun Reddy,South,furniture,Study Table,2.0,581.89,1163.78,Cash
+2146,2024-03-22,Divya Gupta,East,stationery,Stapler,9.0,4832.18,43489.62,net banking
+1904,2024-08-11,Divya Verma,East,GROCERIES,Tea Powder 250g,3.0,99.85,299.55,debit card
+1801,2024-09-11,Anaya Kumar,east,Stationery,Sketch Pens,,1439.51,2879.02,credit card
+1710,2024-01-06,Aarav Joshi,EAST,furniture,Sofa Set,9.0,4207.99,37871.91,Credit Card
+1250,2024-01-13,Kabir Iyer,north,Electronics,LED Monitor,9.0,4125.38,37128.42,upi
+1503,27-05-2024,Isha Joshi,East,Groceries,Tea Powder 250g,1.0,978.15,978.15,cash
+1234,2024-08-12,  Meera Reddy  ,west, Stationery,Sketch Pens,8.0,359.17,2873.36,CREDIT CARD
+1390,2024-01-20,,south,Clothing,Sports Shoes,3.0,4071.75,12215.25,Debit Card
+2111,2024-02-11,Priya Rao, West,Stationery,Sketch Pens,6.0,1424.69,8548.14,Net Banking
+1049,,Aarav Verma,North , Clothing ,Formal Shirt,3.0,712.57,,net banking
+1254,2024-05-14,Pooja Menon,South,GROCERIES,Basmati Rice 5kg,4.0,4242.95,16971.8,upi
+1787,2024-08-02,Aditya Iyer,EAST, Electronics,LED Monitor,4.0,,17776.96,UPI
+1996,2024-04-22,Neha Singh,west, Electronics,Wireless Mouse,2.0,0.0,3154.8,debit card
+1135,2024-08-03,Rohan Verma,South,Clothing,Winter Jacket,2.0,1649.5,,UPI
+1658,2024-01-10,Isha Kumar,West,Groceries,Basmati Rice 5kg,4.0,2949.6,11798.4,upi
+1215,2024-08-20,Kabir Nair,North,Stationery,Stapler,9.0,4092.58,36833.22,Debit Card
+1181,2024-01-04,Karan Patel,,ELECTRONICS,Laptop Stand,3.0,371.03,1113.09,credit card
+2141,2024-01-10,Aarav Sharma,North,groceries,Sugar 1kg,2.0,3966.92,7933.84,upi
+1781,14-03-2024,Priya Kumar,NORTH,FURNITURE,Bed Frame,1.0,1026.7,1026.7,Cash
+2116,2024-07-11,Anaya Nair,South, Stationery,Ball Pen Set,3.0,577.23,1731.69,credit card
+1194,2024-06-16,Rahul Kumar,West,stationery,File Folder,1.0,184.48,184.48,CASH
+1404,,Rohan Joshi,North , Electronics,Bluetooth Speaker,7.0,4913.48,34394.36,Debit Card
+1361,2024-10-14,  Vivaan Sharma  ,north,stationery,Stapler,4.0,2095.2,8380.8,Cash
+1911,,Priya Patel,east,Furniture,Bookshelf,2.0,4122.05,8244.1,Net Banking
+1031,2024-02-08,  Divya Gupta  ,west,Groceries,Tea Powder 250g,4.0,907.35,3629.4,Debit Card
+1004,2024-04-01,Rohan Verma,NORTH,furniture,Study Table,7.0,3069.48,21486.36,Debit Card
+1235,2024-02-23,Sneha Menon,west,Stationery,Ball Pen Set,5.0,1825.64,9128.2, Net Banking
+1884,2024-02-20,,West,groceries,Wheat Flour 5kg,1.0,1435.69,1435.69, Net Banking
+1484,2024-04-13,Aditya Reddy,west,Stationery,Sketch Pens,5.0,1623.63,8118.15,Net Banking
+1137,2024-04-23,Kabir Rao,North, Stationery,Ball Pen Set,2.0,3108.34,,debit card
+1531,2024-04-26,Kabir Sharma,North,GROCERIES,Basmati Rice 5kg,4.0,4771.99,19087.96,CREDIT CARD
+1819,16-02-2024,Sneha Patel, West,Furniture,Bookshelf,5.0,4039.76,20198.8,credit card
+1886,2024-04-16,Aarav Patel,, Stationery,File Folder,7.0,2350.39,16452.73,net banking
+1862,16-04-2024,Divya Singh, West, Clothing ,Winter Jacket,8.0,143.46,1147.68,Cash
+1927,2024-09-11,Karan Joshi,North,Groceries,Basmati Rice 5kg,7.0,587.61,4113.27,debit card
+1530,2024-02-22,  Divya Nair  ,south, Stationery,Sketch Pens,2.0,400.42,,net banking
+2003,2024-07-11,Karan Sharma,east,stationery,Notebook Pack,5.0,1800.07,9000.35,UPI
+1078,2024-06-04,Sneha Rao,EAST,Electronics,Laptop Stand,2.0,3334.51,6669.02,Cash
+1023,2024-06-09,Aditya Gupta,North,clothing,Winter Jacket,3.0,888.99,2666.97,UPI
+1830,2024-04-06,Arjun Sharma, North,Stationery,Notebook Pack,8.0,3638.11,29104.88,Debit Card
+1899,2024-06-26,Sneha Rao,North,furniture,Bookshelf,3.0,2443.79,7331.37,cash
+1505,2024-07-18,Kabir Kumar,East,groceries,Wheat Flour 5kg,3.0,4792.78,14378.34,credit card
+2061,2024-01-23,Divya Nair,north,FURNITURE,Bookshelf,4.0,677.27,2709.08,UPI
+2165,20-04-2024,Aarav Nair, North, Stationery,Ball Pen Set,3.0,4486.32,13458.96,UPI
+1940,14-09-2024,Aditya Sharma,EAST,GROCERIES,Cooking Oil 1L,9.0,1772.67,15954.03,cash
+1639,2024-10-16,Sneha Patel,east,furniture,Office Chair,6.0,1115.58,6693.48,credit card
+1673,2024-09-13,Vivaan Nair,East,Furniture,Bookshelf,7.0,4438.75,,CREDIT CARD
+1535,2024-01-01,Priya Joshi,south,groceries,Sugar 1kg,8.0,401.64,3213.12,Net Banking
+2121,2024-10-08,Anaya Sharma,south,Groceries,Basmati Rice 5kg,6.0,2895.81,17374.86,CASH
+1616,2024-03-06,Arjun Iyer,west,groceries,Tea Powder 250g,6.0,478.77,2872.62,cash
+1601,2024-04-05,Pooja Joshi,EAST, Electronics,Wireless Mouse,9.0,3689.49,33205.41,debit card
+1017,2024-05-30,Arjun Verma,west, Electronics,USB Cable,3.0,1181.32,3543.96,Credit Card
+1431,2024-09-29,Isha Rao,west,Clothing,Denim Jeans,7.0,4293.29,30053.03,upi
+2170,2024-09-25,Pooja Kumar,North ,ELECTRONICS,USB Cable,,1969.83,15758.64,Cash
+1496,18-10-2024,Neha Menon,north,FURNITURE,Office Chair,6.0,4548.88,27293.28,Credit Card
+1141,2024-04-11,Isha Joshi,north,electronics,Wireless Mouse,3.0,883.8,2651.4,credit card
+1792,2024-10-26,Aditya Iyer,East, Stationery,Stapler,2.0,325.96,651.92,Cash
+1880,2024-02-23,Arjun Kumar,west,Stationery,Ball Pen Set,1.0,1352.2,1352.2,cash
+1877,31-03-2024,,West, Clothing ,Cotton T-Shirt,3.0,2821.47,8464.41,cash
+1308,2024-01-22,Pooja Singh,West,FURNITURE,Bookshelf,6.0,1977.55,11865.3,debit card
+1208,2024-08-14,  Arjun Menon  ,west,Electronics,Wireless Mouse,,1534.6,13811.4,upi
+2053,2024-03-27,Aditya Gupta,north,ELECTRONICS,Bluetooth Speaker,8.0,2568.94,20551.52,upi
+2073,2024-04-22,,EAST,groceries,Sugar 1kg,4.0,3558.17,14232.68,upi
+1842,2024-07-05,Neha Menon,NORTH, Clothing ,Cotton T-Shirt,6.0,4074.0,24444.0,net banking
+1019,2024-09-10,  Sneha Singh  ,West, Clothing ,Cotton T-Shirt,3.0,1892.8,5678.4,UPI
+1809,2024-02-13,Divya Joshi,West, Stationery,Sketch Pens,2.0,1888.74,3777.48,cash
+1520,04-05-2024,Arjun Nair,, Stationery,Ball Pen Set,3.0,2211.95,,Cash
+1305,2024-04-12,  Isha Patel  ,south,Stationery,Stapler,5.0,3893.62,19468.1,CREDIT CARD
+1114,2024-10-11,Karan Patel, North,electronics,USB Cable,,4207.74,16830.96,CREDIT CARD
+1296,2024-08-01,Rahul Reddy,south,FURNITURE,Bookshelf,7.0,328.07,2296.49,Credit Card
+1100,06-06-2024,Isha Singh,North ,Groceries,Tea Powder 250g,2.0,1516.73,3033.46,Credit Card
+1380,2024-06-19,,east,GROCERIES,Sugar 1kg,3.0,1655.43,4966.29,Debit Card
+1707,2024-04-19,Sneha Rao,North,ELECTRONICS,USB Cable,3.0,3172.71,9518.13,UPI
+1591,2024-09-29,Pooja Joshi,west,Clothing,Winter Jacket,1.0,2645.06,2645.06,Debit Card
+1103,2024-09-18,Divya Iyer,North,Electronics,Bluetooth Speaker,5.0,336.32,1681.6,CREDIT CARD
+1370,2024-07-05,  Isha Gupta  ,EAST, Clothing ,Cotton T-Shirt,6.0,3919.0,23514.0,Debit Card
+1270,2024-04-21,  Pooja Iyer  ,west,Stationery,Stapler,7.0,212.41,1486.87,CREDIT CARD
+1573,2024-08-22,Neha Gupta, South ,groceries,Cooking Oil 1L,1.0,3944.28,3944.28,CASH
+2047,2024-07-23,Anaya Menon,, Stationery,Notebook Pack,6.0,2398.14,14388.84,cash
+1343,2024-03-12,Arjun Singh,north,groceries,Basmati Rice 5kg,1.0,3073.32,3073.32,CREDIT CARD
+2143,2024-06-06,Sneha Kumar,West,GROCERIES,Sugar 1kg,6.0,1929.41,11576.46,debit card
+1051,2024-02-08,Anaya Singh, West,ELECTRONICS,Wireless Mouse,2.0,2407.24,4814.48,debit card
+1132,02-10-2024,Aarav Gupta,West,Stationery,Ball Pen Set,8.0,3104.87,24838.96,credit card
+1273,2024-02-07,Sneha Reddy, West,Groceries,Wheat Flour 5kg,3.0,3332.08,9996.24,Cash
+2014,27-05-2024,Priya Nair,NORTH, Clothing ,Denim Jeans,8.0,2985.29,23882.32,Cash
+1293,2024-03-17,Priya Menon,south,furniture,Study Table,8.0,1041.4,8331.2,Cash
+1915,2024-02-26,Vivaan Menon,north, Clothing ,Denim Jeans,4.0,3323.84,13295.36,upi
+1782,2024-03-20,Pooja Reddy,west, Electronics,Wireless Mouse,6.0,3149.56,18897.36,credit card
+1665,2024-02-23,Karan Rao,SOUTH,groceries,Tea Powder 250g,4.0,1598.07,6392.28,UPI
+1159,2024-06-12,Sneha Sharma,North , Electronics,Bluetooth Speaker,1.0,3050.95,3050.95, Net Banking
+1848,2024-07-11,Vivaan Iyer,North , Electronics,Wireless Mouse,5.0,3143.88,15719.4, Net Banking
+1021,2024-09-20,Isha Nair,East,GROCERIES,Wheat Flour 5kg,2.0,1782.89,3565.78,Net Banking
+1454,2024-01-03,Karan Patel,North,Furniture,Office Chair,2.0,4624.16,9248.32,Credit Card
+2040,2024-07-01,Aditya Sharma,east,electronics,Laptop Stand,7.0,1726.77,12087.39,debit card
+1594,2024-06-28,Meera Iyer, North, Electronics,LED Monitor,6.0,4131.36,24788.16,upi
+2021,2024-01-18,Priya Verma,,FURNITURE,Study Table,3.0,3733.65,11200.95,Debit Card
+1457,2024-06-24,Arjun Gupta,East,furniture,Office Chair,5.0,1964.7,9823.5,debit card
+1401,2024-10-25,Priya Menon,West, Stationery,Sketch Pens,9.0,2011.75,18105.75,Debit Card
+1861,2024-06-30,,NORTH,clothing,Winter Jacket,3.0,2532.16,7596.48, Net Banking
+2187,2024-08-08,Isha Gupta, North,FURNITURE,Office Chair,5.0,3085.75,15428.75,upi
+1521,2024-08-10,Rohan Patel,EAST,FURNITURE,Bookshelf,6.0,4879.23,29275.38,CREDIT CARD
+1016,2024-05-26,Isha Rao,East,Groceries,Sugar 1kg,4.0,3243.61,12974.44,
+1533,2024-04-24,  Aditya Rao  ,EAST,Electronics,Bluetooth Speaker,4.0,2267.46,9069.84,credit card
+2008,2024-07-10,Aditya Gupta,west, Stationery,Sketch Pens,4.0,3349.03,13396.12,cash
+1668,2024-09-21,Kabir Kumar,west,FURNITURE,Study Table,7.0,3694.46,25861.22,Debit Card
+1647,13-06-2024,Arjun Gupta,NORTH, Electronics,LED Monitor,4.0,1116.03,4464.12,CASH
+1344,2024-02-25,Rahul Gupta,,Electronics,Wireless Mouse,6.0,1861.13,11166.78,Debit Card
+1339,,Meera Verma, West,stationery,Notebook Pack,7.0,1492.73,10449.11,Debit Card
+1024,2024-09-29,Divya Verma,EAST,furniture,Study Table,8.0,3500.23,,CASH
+1638,2024-01-30,  Rohan Nair  ,East,stationery,Stapler,1.0,3349.3,3349.3,Debit Card
+1189,,Divya Rao,West,furniture,Bookshelf,9.0,2497.68,22479.12,Net Banking
+2052,2024-01-02,Sneha Sharma, North,electronics,Wireless Mouse,4.0,626.18,,credit card
+2071,2024-06-09,Neha Iyer,North ,Clothing,Denim Jeans,2.0,1390.13,2780.26,UPI
+2177,2024-05-25,Aarav Reddy,North,Furniture,Bed Frame,3.0,4232.45,12697.35, Net Banking
+2083,2024-02-14,  Arjun Nair  ,NORTH,electronics,Laptop Stand,1.0,657.42,657.42,upi
+1008,2024-03-02,Pooja Patel, South , Electronics,LED Monitor,8.0,,26770.56,credit card
+1603,2024-05-12,Sneha Menon,NORTH,Electronics,LED Monitor,7.0,0.0,4325.79,upi
+1589,2024-05-16,Divya Verma,south, Stationery,Notebook Pack,8.0,3735.76,,CREDIT CARD
+2126,2024-10-18,Isha Joshi,south,Furniture,Office Chair,1.0,2216.2,2216.2,debit card
+1216,2024-05-06,Neha Iyer, West, Electronics,Laptop Stand,1.0,1979.87,1979.87,Cash
+1110,2024-01-17,Aarav Kumar, South ,Furniture,Sofa Set,-8.0,1336.03,10688.24,
+1220,2024-06-03,Isha Reddy,east,ELECTRONICS,Wireless Mouse,5.0,4517.14,22585.7,upi
+2142,2024-03-15,Karan Singh,SOUTH,groceries,Wheat Flour 5kg,8.0,1976.36,15810.88,CREDIT CARD
+1922,2024-04-11,Meera Verma, South ,ELECTRONICS,Bluetooth Speaker,6.0,4683.92,28103.52,Credit Card
+1204,2024-02-08,Neha Reddy,,ELECTRONICS,Laptop Stand,9.0,3952.81,35575.29,upi
+1839,2024-03-18,Kabir Joshi,west,Electronics,Wireless Mouse,3.0,4715.92,14147.76,Debit Card
+1549,2024-03-12,Pooja Joshi,North ,Stationery,Sketch Pens,5.0,2228.89,11144.45,Debit Card
+1028,2024-05-24,  Neha Iyer  ,west, Stationery,Ball Pen Set,8.0,1390.62,11124.96,debit card
+1231,2024-09-02,Sneha Joshi,SOUTH,Clothing,Sports Shoes,5.0,3742.01,18710.05,Cash
+1798,2024-02-22,Rahul Reddy,South,Stationery,Notebook Pack,4.0,3683.84,14735.36,upi
+1053,2024-09-05,Neha Menon,SOUTH,furniture,Study Table,,2282.01,13692.06,Debit Card
+2029,2024-04-14,,South,Clothing,Formal Shirt,2.0,2332.65,4665.3,UPI
+2054,2024-08-29,Meera Verma,east,groceries,Tea Powder 250g,5.0,144.53,722.65,CREDIT CARD
+2099,2024-03-03,Priya Nair, West, Electronics,Wireless Mouse,3.0,843.9,2531.7,net banking
+1075,2024-10-23,Rahul Singh,South,furniture,Office Chair,6.0,4557.9,27347.4,Cash
+1696,2024-08-06,Neha Verma, West,FURNITURE,Study Table,1.0,1731.32,1731.32,Credit Card
+1537,2024-10-11,,West,FURNITURE,Sofa Set,6.0,0.0,5414.28,UPI
+1047,2024-09-09,Rahul Iyer,West,GROCERIES,Tea Powder 250g,-6.0,4751.51,28509.06,Net Banking
+1197,2024-04-10,Karan Singh,west,clothing,Cotton T-Shirt,5.0,2229.6,11148.0,credit card
+1570,2024-09-15,Rahul Nair,West,FURNITURE,Office Chair,4.0,3890.53,15562.12,Net Banking
+1898,2024-06-21,Isha Nair,East,stationery,Stapler,8.0,833.29,6666.32,CASH
+1966,2024-01-28,Aarav Nair,West, Clothing ,Formal Shirt,4.0,,12110.68,Credit Card
+1127,2024-08-07,Rohan Reddy,west,Furniture,Sofa Set,4.0,2548.98,10195.92,UPI
+1833,2024-08-28,Pooja Joshi,North,FURNITURE,Office Chair,3.0,596.89,1790.67, Net Banking
+1949,2024-03-15,Karan Rao,east, Clothing ,Sports Shoes,8.0,2226.3,17810.4,debit card
+1065,2024-09-15,  Neha Menon  , South ,electronics,Bluetooth Speaker,1.0,1877.69,1877.69,Net Banking
+1398,2024-08-04,Rahul Singh,EAST,GROCERIES,Basmati Rice 5kg,3.0,50.92,152.76,UPI
+2023,2024-05-16,Anaya Rao,West,furniture,Bookshelf,-5.0,4399.55,21997.75,upi
+1811,2024-03-07,Aditya Reddy,SOUTH,clothing,Winter Jacket,7.0,893.32,6253.24,Debit Card
+1989,2024-04-10,Aditya Iyer, North,Furniture,Bookshelf,5.0,1978.27,,net banking
+1757,2024-09-15,Sneha Rao,,stationery,File Folder,4.0,,8302.68, Net Banking
+1768,2024-09-19,Pooja Reddy,South, Electronics,Wireless Mouse,8.0,4636.41,37091.28,debit card
+1540,2024-05-22,Vivaan Kumar,North ,ELECTRONICS,Wireless Mouse,6.0,3610.97,21665.82,Net Banking
+1334,2024-08-11,Kabir Kumar,West,Clothing,Denim Jeans,8.0,1022.28,8178.24,UPI
+1856,2024-01-24,Karan Gupta,NORTH,Electronics,Laptop Stand,1.0,1405.88,1405.88,upi
+2151,2024-08-06,Aditya Singh,NORTH,Electronics,Wireless Mouse,5.0,4254.92,21274.6,Net Banking
+1402,2024-05-11,Pooja Patel,east,stationery,Notebook Pack,6.0,2410.35,14462.1,debit card
+1972,2024-02-12,Priya Menon,North ,FURNITURE,Sofa Set,7.0,562.7,3938.9,Net Banking
+1063,2024-08-10,Priya Singh,EAST, Clothing ,Formal Shirt,6.0,2019.39,12116.34,net banking
+1219,2024-10-11,  Karan Verma  ,EAST,GROCERIES,Cooking Oil 1L,9.0,3249.93,29249.37,Credit Card
+1358,2024-05-22,Neha Singh,South,Electronics,Laptop Stand,6.0,3821.32,22927.92,CASH
+2150,2024-08-05,Arjun Singh,EAST,Groceries,Cooking Oil 1L,9.0,1297.43,11676.87,debit card
+1377,2024-04-15,Divya Kumar,south,stationery,File Folder,7.0,630.54,4413.78, Net Banking
+2070,2024-08-09,Priya Menon,East,Clothing,Winter Jacket,4.0,2438.57,9754.28,Debit Card
+1276,2024-03-21,Isha Reddy,east, Electronics,Wireless Mouse,9.0,2271.63,20444.67,CREDIT CARD
+1794,2024-09-01,,West,Furniture,Bed Frame,1.0,4891.07,4891.07,UPI
+1993,2024-07-25,Anaya Reddy,north,electronics,LED Monitor,8.0,2258.27,18066.16,upi
+1663,31-05-2024,Anaya Iyer,west,GROCERIES,Tea Powder 250g,8.0,2644.57,,debit card
+1516,,Rahul Menon,west,Furniture,Office Chair,6.0,1543.91,9263.46,CREDIT CARD
+2062,2024-07-04,Priya Gupta,North,ELECTRONICS,Bluetooth Speaker,,2469.1,12345.5,Cash
+1739,2024-01-21,Sneha Kumar,West, Stationery,Sketch Pens,4.0,2069.41,8277.64, Net Banking
+1236,2024-01-30,Aarav Singh, South ,Clothing,Formal Shirt,7.0,0.0,1880.2,Debit Card
+2164,2024-10-06,Neha Iyer,South, Clothing ,Sports Shoes,-3.0,4948.35,14845.05,Net Banking
+1587,2024-08-09,Rahul Menon,west,Clothing,Formal Shirt,2.0,4645.44,9290.88,UPI
+1776,2024-02-23,Rahul Singh,South,GROCERIES,Sugar 1kg,2.0,1078.46,2156.92,cash
+1713,2024-02-02,Isha Iyer,West,Stationery,Stapler,9.0,3421.2,30790.8,credit card
+1416,2024-02-06,Priya Sharma, West, Electronics,USB Cable,3.0,742.94,2228.82,cash
+1101,2024-10-19,,west,ELECTRONICS,Wireless Mouse,5.0,492.58,2462.9,upi
+1873,2024-07-05,Rohan Rao,South,furniture,Office Chair,6.0,4279.01,25674.06,UPI
+1183,2024-04-27,Anaya Menon, North,FURNITURE,Bed Frame,1.0,2135.18,2135.18,CASH
+1333,2024-08-05,Meera Reddy,North,FURNITURE,Sofa Set,5.0,2472.49,12362.45,credit card
+2043,2024-03-09,Sneha Verma,South,Stationery,Stapler,6.0,3894.37,23366.22,CREDIT CARD
+1807,2024-05-07,Aarav Nair,SOUTH, Clothing ,Denim Jeans,3.0,4054.44,12163.32,net banking
+1467,,Anaya Reddy,, Stationery,File Folder,6.0,3006.7,18040.2,debit card
+2144,2024-08-06,Aditya Sharma,East,FURNITURE,Study Table,2.0,2183.06,4366.12,debit card
+1970,,Karan Joshi,East,FURNITURE,Bookshelf,2.0,924.95,1849.9,Debit Card
+1259,2024-02-15,Divya Gupta,east,clothing,Denim Jeans,5.0,3123.5,15617.5,net banking
+1139,2024-04-07,Aditya Kumar,NORTH,stationery,Notebook Pack,6.0,1668.81,10012.86,net banking
+1853,2024-08-29,Divya Patel,north,furniture,Bed Frame,2.0,4696.86,9393.72,cash
+1671,2024-03-16,Rahul Menon,SOUTH,clothing,Winter Jacket,3.0,1922.82,5768.46, Net Banking
+2173,2024-03-26,Meera Singh,East,Groceries,Wheat Flour 5kg,9.0,3545.31,31907.79,cash
+1775,2024-05-04,,east, Electronics,USB Cable,5.0,4848.72,24243.6,debit card
+1624,2024-03-01,Rohan Reddy,EAST,furniture,Office Chair,7.0,1563.49,10944.43,debit card
+2051,2024-05-29,Aditya Reddy, South ,Furniture,Bed Frame,5.0,1623.8,8119.0,Debit Card
+1895,2024-05-28,Karan Rao, South ,Furniture,Office Chair,8.0,977.38,7819.04, Net Banking
+2056,2024-03-15,Sneha Joshi, West,FURNITURE,Study Table,4.0,2492.77,9971.08,upi
+1041,2024-01-05,Divya Verma, South ,Furniture,Office Chair,5.0,1204.48,6022.4,Cash
+2115,2024-09-15,Rahul Joshi, West,Groceries,Wheat Flour 5kg,5.0,2088.35,10441.75, Net Banking
+2022,03-09-2024,Divya Nair,SOUTH,Furniture,Study Table,1.0,4735.49,4735.49,upi
+1073,2024-09-10,Priya Menon,EAST,FURNITURE,Bookshelf,8.0,2937.79,23502.32,net banking
+1479,2024-10-05,Neha Iyer, South ,furniture,Bookshelf,6.0,890.31,5341.86,Net Banking
+1598,2024-04-08,, West,stationery,Stapler,7.0,3677.74,25744.18,Cash
+1581,2024-07-24,Kabir Verma, South ,groceries,Tea Powder 250g,2.0,3955.28,7910.56,upi
+1085,2024-08-13,Sneha Kumar, North,groceries,Sugar 1kg,5.0,1507.61,7538.05,net banking
+1033,2024-02-02,Vivaan Iyer, West,Clothing,Winter Jacket,1.0,4065.46,4065.46,upi
+1309,2024-08-08,Sneha Reddy,NORTH,FURNITURE,Study Table,3.0,1139.55,3418.65,net banking
+1617,2024-08-26,  Arjun Singh  ,NORTH, Stationery,Ball Pen Set,3.0,4279.28,12837.84,cash
+1936,2024-04-06,Kabir Gupta,west,Electronics,Bluetooth Speaker,4.0,2835.42,11341.68,Cash
+2160,2024-07-30,Isha Patel,SOUTH,Clothing,Denim Jeans,7.0,3542.24,24795.68,Credit Card
+1788,2024-06-16,Divya Reddy,East,Groceries,Cooking Oil 1L,3.0,3504.96,,Cash
+1192,2024-04-21,Vivaan Nair,north, Electronics,Bluetooth Speaker,9.0,3361.66,30254.94, Net Banking
+1604,2024-04-13,Vivaan Verma,east,clothing,Winter Jacket,1.0,364.83,364.83,net banking
+2122,2024-07-28,  Anaya Iyer  ,South,clothing,Cotton T-Shirt,8.0,4324.04,34592.32,cash
+1481,2024-10-08,Vivaan Gupta,SOUTH,stationery,Stapler,8.0,1762.0,14096.0,upi
+1369,21-06-2024,Rohan Nair,east,clothing,Formal Shirt,7.0,720.52,5043.64,Net Banking
+1278,2024-07-10,  Anaya Patel  ,north, Stationery,Sketch Pens,1.0,1594.32,1594.32,credit card
+1513,2024-08-03,Divya Joshi,EAST,Clothing,Formal Shirt,5.0,3479.96,17399.8,UPI
+2069,2024-03-11,Meera Sharma,South,GROCERIES,Tea Powder 250g,6.0,2896.68,17380.08,upi
+1482,2024-06-29,Priya Kumar,EAST, Stationery,Stapler,2.0,4232.61,8465.22,debit card
+1071,2024-10-15,Kabir Patel,north,Electronics,Wireless Mouse,4.0,2870.95,11483.8, Net Banking
+1632,2024-02-25,Karan Patel,SOUTH,Electronics,Bluetooth Speaker,7.0,4816.31,33714.17,credit card
+1572,2024-10-14,Arjun Menon,east,Furniture,Sofa Set,4.0,2746.88,10987.52,cash
+1875,2024-04-24,  Aditya Sharma  ,North, Clothing ,Denim Jeans,9.0,2911.47,26203.23,upi
+1723,2024-09-20,Kabir Joshi,East,clothing,Cotton T-Shirt,6.0,748.57,4491.42,cash
+2103,2024-05-07,Sneha Kumar,,clothing,Winter Jacket,4.0,2839.18,11356.72,CASH
+2006,2024-05-01,Divya Sharma,North ,Stationery,Sketch Pens,6.0,1776.08,10656.48,net banking
+1607,28-09-2024,Aditya Nair,EAST,FURNITURE,Sofa Set,8.0,1379.1,11032.8,Cash
+1785,2024-04-21,Isha Kumar,EAST,Stationery,Sketch Pens,4.0,2969.16,11876.64,upi
+1133,2024-04-29,, West,stationery,Stapler,8.0,2947.5,23580.0, Net Banking
+1223,2024-04-27,Kabir Kumar, West,electronics,USB Cable,4.0,1995.22,7980.88,debit card
+1892,2024-05-28,Aditya Joshi,West,FURNITURE,Bed Frame,1.0,2224.09,2224.09,CREDIT CARD
+1268,2024-08-24,Sneha Verma,North , Stationery,Ball Pen Set,9.0,4754.77,42792.93,CREDIT CARD
+2050,2024-01-07,Aditya Joshi,NORTH,clothing,Sports Shoes,2.0,1349.3,2698.6,cash
+1082,2024-09-05,Meera Nair,East, Clothing ,Formal Shirt,5.0,933.8,4669.0,net banking
+1682,2024-09-13,Aarav Kumar, North,ELECTRONICS,LED Monitor,3.0,834.68,,Credit Card
+1637,2024-10-10,Neha Menon, South ,ELECTRONICS,Wireless Mouse,3.0,,,Net Banking
+1116,2024-01-12,Arjun Singh,EAST,furniture,Sofa Set,2.0,4328.57,8657.14,Credit Card
+1429,2024-03-22,Divya Iyer,South,FURNITURE,Bed Frame,,1600.67,9604.02,cash
+1468,2024-03-09,Pooja Patel,EAST,Clothing,Sports Shoes,3.0,869.22,2607.66,Net Banking
+1477,2024-08-16,Aditya Sharma,SOUTH,electronics,Laptop Stand,2.0,3102.73,6205.46,Debit Card
+1938,2024-05-25,Neha Nair, South ,GROCERIES,Cooking Oil 1L,7.0,2936.82,20557.74, Net Banking
+1209,2024-01-16,Meera Patel, North,FURNITURE,Office Chair,1.0,1462.19,1462.19,CREDIT CARD
+1345,2024-05-28,Kabir Singh,EAST,ELECTRONICS,Wireless Mouse,3.0,1504.19,4512.57,CASH
+1330,2024-01-28,Divya Patel,South,Clothing,Sports Shoes,1.0,1800.8,1800.8,upi
+2094,01-09-2024,Pooja Reddy,West,Electronics,LED Monitor,1.0,2936.35,2936.35,net banking
+1015,16-07-2024,Priya Verma,East,Clothing,Cotton T-Shirt,6.0,2702.08,16212.48, Net Banking
+1560,2024-01-02,Kabir Iyer,west,Electronics,Bluetooth Speaker,7.0,3016.83,21117.81,Credit Card
+1426,2024-07-07,  Divya Rao  ,North,furniture,Sofa Set,9.0,4404.77,39642.93,UPI
+1528,2024-08-03,Arjun Menon, North, Stationery,Notebook Pack,3.0,1339.0,4017.0,Credit Card
+1853,2024-08-29,Divya Patel,north,furniture,Bed Frame,2.0,4696.86,9393.72,cash
+1767,2024-02-04,Pooja Nair,West,stationery,Stapler,1.0,4687.9,4687.9,Cash
+2132,2024-02-07,Sneha Nair,west,Stationery,Stapler,7.0,4403.12,30821.84,credit card
+1437,2024-07-07,Neha Kumar,East,furniture,Bed Frame,4.0,2744.07,,cash
+1721,2024-04-04,Neha Iyer,east,GROCERIES,Sugar 1kg,9.0,215.46,1939.14,upi
+1916,2024-08-15,Priya Rao,EAST,GROCERIES,Basmati Rice 5kg,5.0,3408.66,17043.3,Debit Card
+1807,2024-05-07,Aarav Nair,SOUTH, Clothing ,Denim Jeans,3.0,4054.44,12163.32,net banking
+2009,2024-02-07,Rahul Kumar,North ,ELECTRONICS,LED Monitor,,4847.74,24238.7,CASH
+1107,2024-07-04,Meera Iyer,north, Stationery,Stapler,3.0,1771.66,5314.98,Debit Card
+1891,2024-10-12,Vivaan Verma,East,clothing,Cotton T-Shirt,2.0,1279.92,2559.84,cash
+1007,2024-06-11,Isha Sharma,West,electronics,Wireless Mouse,3.0,3867.79,,CASH
+1770,2024-07-25,Sneha Reddy,East,Furniture,Bookshelf,8.0,2286.75,18294.0,Cash
+1863,2024-05-04,Aditya Joshi,North, Clothing ,Winter Jacket,5.0,,5184.7,debit card
+1368,2024-04-03,Arjun Rao,South,electronics,Bluetooth Speaker,7.0,4034.57,28241.99,Debit Card
+1620,2024-08-14,Sneha Nair,west,furniture,Bookshelf,1.0,4100.89,4100.89, Net Banking
+1841,2024-01-20,,SOUTH,Electronics,Bluetooth Speaker,9.0,2515.74,22641.66,credit card
+2075,2024-07-04,Karan Rao,North,Groceries,Cooking Oil 1L,1.0,1542.9,1542.9,UPI
+1376,2024-02-19,Pooja Reddy, West,groceries,Basmati Rice 5kg,2.0,274.21,548.42,CREDIT CARD
+1895,2024-05-28,Karan Rao, South ,Furniture,Office Chair,8.0,977.38,7819.04, Net Banking
+1582,2024-10-12,Aarav Verma,north,Clothing,Winter Jacket,8.0,1864.43,14915.44,Credit Card
+1027,2024-04-12,Anaya Gupta,west,ELECTRONICS,Laptop Stand,4.0,4218.01,16872.04,UPI
+1797,2024-01-21,Kabir Reddy, West,FURNITURE,Study Table,5.0,3194.03,15970.15,Credit Card
+1455,,Rohan Joshi,SOUTH,FURNITURE,Study Table,1.0,1023.61,1023.61,upi
+2189,2024-07-14,Priya Patel,SOUTH,Stationery,Ball Pen Set,,0.0,13681.85, Net Banking
+2156,2024-10-20,Pooja Menon,West, Stationery,Notebook Pack,1.0,2239.51,2239.51,net banking
+1677,2024-02-29,Kabir Joshi,SOUTH,stationery,File Folder,9.0,3085.19,27766.71,credit card
+1646,09-09-2024,Neha Kumar, South ,FURNITURE,Study Table,3.0,4301.27,12903.81,Debit Card
+2194,2024-03-07,Sneha Joshi,NORTH,FURNITURE,Bed Frame,3.0,3456.15,10368.45,Cash
+1828,2024-04-03,Neha Kumar,east,stationery,Sketch Pens,7.0,1231.89,8623.23,upi
+2036,2024-02-29,Isha Gupta,North ,stationery,File Folder,3.0,139.88,419.64,UPI
+1382,2024-02-10,Kabir Menon,West,stationery,Notebook Pack,2.0,958.09,1916.18,debit card
+1680,2024-10-18,Neha Rao,south,stationery,Sketch Pens,2.0,779.89,1559.78,upi
+1233,2024-06-27,Isha Verma,west, Clothing ,Formal Shirt,5.0,4904.66,24523.3,CREDIT CARD
+2169,2024-06-04,Aarav Iyer,east,Furniture,Sofa Set,4.0,4504.4,18017.6,Net Banking
+1850,2024-05-30,Karan Rao,East,Furniture,Bed Frame,6.0,1787.06,10722.36,Cash
+2027,2024-04-22,Karan Reddy,north,Stationery,Ball Pen Set,3.0,2328.62,6985.86,Debit Card
+1029,2024-01-01,Divya Rao,North, Electronics,LED Monitor,2.0,1236.95,2473.9,Credit Card
+1908,2024-03-03,  Kabir Iyer  ,west,FURNITURE,Bed Frame,5.0,3743.96,18719.8,UPI
+1588,2024-08-24,Aditya Singh,North, Stationery,File Folder,3.0,2568.98,7706.94,upi
+1567,2024-01-18,Karan Singh,,stationery,Ball Pen Set,9.0,1699.83,15298.47,Credit Card
+1760,2024-05-02,Priya Kumar,EAST,stationery,Stapler,9.0,4343.41,39090.69,Credit Card
+1867,23-04-2024,Aditya Reddy, West,groceries,Sugar 1kg,,2889.58,5779.16,Debit Card
+1289,2024-05-17,Isha Sharma,north,groceries,Basmati Rice 5kg,4.0,3642.34,14569.36,upi
+1825,2024-08-03,Rahul Nair, West,FURNITURE,Bookshelf,1.0,2937.94,2937.94,net banking
+1813,2024-03-30,Anaya Rao, South , Electronics,LED Monitor,3.0,362.64,1087.92,CASH
+1492,2024-09-02,Aditya Rao,EAST,Stationery,File Folder,5.0,357.92,1789.6,UPI
+1921,2024-03-23,,west,Stationery,Sketch Pens,6.0,1088.83,6532.98,Debit Card
+1959,2024-08-27,Sneha Joshi, North,Electronics,Bluetooth Speaker,7.0,4631.37,32419.59,Credit Card
+1645,2024-09-09,Pooja Iyer,north, Clothing ,Winter Jacket,9.0,4508.76,,credit card
+1284,2024-03-02,Meera Rao,north,Furniture,Study Table,1.0,560.45,560.45,credit card
+1510,2024-01-17,Karan Singh,West,stationery,Ball Pen Set,4.0,1107.04,4428.16,Debit Card
+1726,2024-03-10,Rahul Verma,North ,ELECTRONICS,Bluetooth Speaker,2.0,1022.38,2044.76,CREDIT CARD
+1575,2024-05-18,Kabir Singh,west,clothing,Formal Shirt,5.0,3794.87,,debit card
+1823,2024-04-19,Karan Verma,west,clothing,Winter Jacket,8.0,4214.72,33717.76,UPI
+1079,11-08-2024,Karan Sharma, West,groceries,Tea Powder 250g,7.0,2162.61,15138.27,credit card
+1755,2024-02-10,Aditya Patel, South ,ELECTRONICS,Bluetooth Speaker,6.0,2798.04,16788.24,net banking
+1502,2024-07-21,Aarav Singh,West,ELECTRONICS,USB Cable,3.0,117.63,352.89,debit card
+2018,04-02-2024,Priya Sharma,west,FURNITURE,Bed Frame,7.0,2130.44,14913.08, Net Banking
+1660,2024-04-14,Meera Gupta,North,electronics,Wireless Mouse,3.0,2365.36,7096.08,cash
+1980,2024-08-12,Arjun Patel,North, Electronics,Bluetooth Speaker,1.0,1645.37,1645.37,net banking
+1837,2024-07-19,Aditya Menon,East,Furniture,Study Table,5.0,2806.22,14031.1,UPI
+1500,2024-10-09,Arjun Sharma,EAST,Furniture,Study Table,2.0,2277.22,4554.44,UPI
+1974,2024-05-25,Aditya Kumar,North,clothing,Formal Shirt,7.0,1456.1,10192.7,credit card
+1495,2024-02-27,Aarav Gupta, North,Stationery,Stapler,9.0,984.53,8860.77,credit card
+1685,2024-01-27,Anaya Iyer,south,GROCERIES,Basmati Rice 5kg,6.0,1112.1,6672.6,CREDIT CARD
+1038,2024-09-21,Isha Joshi, North,GROCERIES,Sugar 1kg,7.0,4786.16,33503.12,credit card
+1717,2024-07-26,Sneha Kumar,North , Stationery,Stapler,,3479.37,17396.85,Credit Card
+1489,2024-06-15,Divya Sharma,,GROCERIES,Sugar 1kg,1.0,2029.92,2029.92,debit card
+1969,2024-05-31,Arjun Singh,East,furniture,Study Table,8.0,2484.47,19875.76,Credit Card
+1106,2024-09-07,Aditya Nair,south,clothing,Formal Shirt,5.0,291.48,,UPI
+1708,2024-07-02,Isha Reddy, South , Electronics,LED Monitor,1.0,3744.25,3744.25,debit card
+1669,2024-04-05,Isha Singh,West,Groceries,Cooking Oil 1L,-6.0,2553.0,15318.0,CREDIT CARD
+1126,2024-02-04,Divya Iyer,East,ELECTRONICS,USB Cable,6.0,201.73,1210.38,upi
+1793,2024-01-09,Sneha Joshi,East,FURNITURE,Sofa Set,8.0,4664.06,,Net Banking
+1385,04-08-2024,, North,groceries,Sugar 1kg,1.0,4195.78,4195.78,upi
+1162,28-05-2024,Arjun Iyer,east, Stationery,Notebook Pack,9.0,3924.35,35319.15,CASH
+2143,2024-06-06,Sneha Kumar,West,GROCERIES,Sugar 1kg,6.0,1929.41,11576.46,debit card
+1490,2024-07-17,Arjun Reddy,NORTH,ELECTRONICS,LED Monitor,7.0,86.4,604.8,cash
+1571,2024-09-11,Sneha Patel,North ,stationery,Ball Pen Set,8.0,985.48,7883.84,debit card
+1374,07-10-2024,Rahul Reddy,east,stationery,Sketch Pens,6.0,1765.47,10592.82,upi
+1442,2024-10-09,Priya Verma,North,ELECTRONICS,Wireless Mouse,1.0,3607.65,3607.65,upi
+1730,2024-06-23,  Arjun Rao  ,west,groceries,Basmati Rice 5kg,5.0,579.61,2898.05, Net Banking
+1737,2024-01-04,Vivaan Reddy,south,clothing,Cotton T-Shirt,9.0,271.6,2444.4, Net Banking
+1777,2024-08-30,Sneha Nair,NORTH, Stationery,File Folder,3.0,3803.6,11410.8,UPI
+1375,2024-08-08,Rahul Menon,EAST,Groceries,Tea Powder 250g,4.0,4436.13,17744.52,Debit Card
+1951,2024-01-23,Kabir Iyer,NORTH,GROCERIES,Tea Powder 250g,3.0,3596.94,10790.82, Net Banking
+1641,2024-06-02,Vivaan Rao,SOUTH,groceries,Tea Powder 250g,9.0,1688.41,15195.69,CREDIT CARD
+1119,2024-02-01,Neha Nair,south,Stationery,Ball Pen Set,9.0,4307.61,38768.49,debit card
+1882,2024-08-06,  Aditya Gupta  ,south,stationery,File Folder,1.0,4951.37,4951.37,credit card
+1577,30-05-2024,Anaya Verma,west,Clothing,Sports Shoes,5.0,1310.59,6552.95,UPI
+1994,2024-09-04,Karan Rao,EAST,FURNITURE,Sofa Set,6.0,3537.7,21226.2,Credit Card
+1597,11-08-2024,Karan Singh,North ,Furniture,Bed Frame,9.0,245.12,2206.08,CREDIT CARD
+1957,2024-10-04,Karan Singh, North,Furniture,Bed Frame,7.0,465.81,3260.67,Debit Card
+1620,2024-08-14,Sneha Nair,west,furniture,Bookshelf,1.0,4100.89,4100.89, Net Banking
+1580,2024-06-04,Anaya Kumar,SOUTH,Clothing,Cotton T-Shirt,8.0,3531.24,28249.92,upi
+1128,2024-09-18,Vivaan Verma, West,stationery,Ball Pen Set,7.0,1420.3,9942.1,upi
+1804,2024-06-29,Isha Rao, South , Electronics,Wireless Mouse,7.0,4125.18,,Credit Card
+1838,2024-01-20,Aditya Sharma,west,Clothing,Cotton T-Shirt,1.0,2793.9,2793.9, Net Banking
+1676,06-10-2024,Rahul Rao,East,electronics,Laptop Stand,9.0,2754.63,24791.67,upi
+1400,11-05-2024,Priya Sharma,West,GROCERIES,Tea Powder 250g,-6.0,339.9,2039.4,debit card
+1655,2024-05-12,Kabir Sharma,North ,ELECTRONICS,USB Cable,7.0,3465.63,24259.41,CASH
+1865,14-01-2024,Rohan Rao,East,ELECTRONICS,USB Cable,2.0,,3166.68, Net Banking
+1175,2024-10-11,Arjun Nair,West,GROCERIES,Wheat Flour 5kg,2.0,584.32,1168.64,CASH
+1321,2024-05-18,Pooja Iyer,North , Stationery,Sketch Pens,2.0,1742.43,3484.86,UPI
+2067,2024-01-28,Pooja Reddy,West, Electronics,Laptop Stand,2.0,2826.73,5653.46,UPI
+1470,2024-08-10,Aarav Iyer,SOUTH, Electronics,Bluetooth Speaker,3.0,2437.26,7311.78,credit card
+1956,2024-01-13,Rohan Menon,west,Electronics,Wireless Mouse,9.0,148.51,1336.59,Debit Card
+2183,2024-07-22,Aarav Joshi,East, Electronics,USB Cable,9.0,3084.42,27759.78,Net Banking
+1611,2024-01-19,Anaya Joshi,North ,Stationery,Stapler,7.0,1858.57,13009.99,net banking
+1080,2024-07-12,Aditya Verma,north,clothing,Denim Jeans,6.0,2231.78,13390.68,cash
+1534,2024-07-22,Karan Iyer,South,Electronics,Bluetooth Speaker,7.0,4399.8,30798.6,CASH
+1759,2024-01-19,, South ,FURNITURE,Bookshelf,2.0,3668.96,7337.92,credit card
+1458,2024-05-16,Anaya Singh,West,electronics,Bluetooth Speaker,-1.0,4633.99,18535.96,credit card
+1291,30-07-2024,Arjun Rao,East,GROCERIES,Basmati Rice 5kg,8.0,3287.27,26298.16,CREDIT CARD
+1371,09-10-2024,Divya Menon,EAST, Stationery,File Folder,8.0,,36208.0,debit card
+1987,2024-08-18,Sneha Iyer,North ,FURNITURE,Bed Frame,6.0,2837.32,17023.92,net banking
+1478,2024-06-25,Karan Reddy, North,Stationery,File Folder,2.0,4851.87,9703.74,Debit Card
+1960,2024-02-22,Rahul Joshi,East,groceries,Wheat Flour 5kg,3.0,3923.43,11770.29,cash
+2074,2024-03-10,Divya Reddy,North , Clothing ,Cotton T-Shirt,8.0,3926.34,,upi
+1878,2024-01-20,Karan Nair, West,Electronics,Laptop Stand,1.0,343.58,343.58,Net Banking
+1474,2024-05-24,Divya Patel, South , Stationery,File Folder,3.0,3716.28,11148.84,upi
+1198,2024-01-21,Karan Gupta,east,clothing,Cotton T-Shirt,2.0,871.48,1742.96, Net Banking
+1186,2024-10-06,Isha Sharma,West,groceries,Cooking Oil 1L,9.0,84.79,763.11,debit card
+1719,2024-10-22,Kabir Menon, South ,Clothing,Sports Shoes,1.0,2869.13,2869.13,Debit Card
+1422,2024-05-05,Priya Kumar,east,Stationery,Stapler,2.0,4458.76,8917.52,CREDIT CARD
+1452,2024-02-14,Vivaan Nair,south,Stationery,Ball Pen Set,1.0,247.07,247.07,CASH
+1257,2024-06-29,Isha Menon,EAST,ELECTRONICS,Bluetooth Speaker,8.0,,25583.84, Net Banking
+1136,2024-08-21,Karan Reddy,South,Furniture,Bed Frame,7.0,853.79,5976.53,UPI
+1790,2024-06-24,Neha Singh, West,FURNITURE,Sofa Set,1.0,3939.05,3939.05,Credit Card
+1982,2024-05-25,Rohan Sharma, North,furniture,Bed Frame,9.0,2981.01,26829.09,upi
+1619,2024-08-24,Divya Kumar,,groceries,Wheat Flour 5kg,5.0,229.89,1149.45,cash
+1584,2024-09-19,Pooja Joshi,west,furniture,Study Table,7.0,4602.97,32220.79,cash
+1855,2024-10-01,Vivaan Kumar, West,Electronics,Wireless Mouse,8.0,1133.9,9071.2,net banking
+2128,2024-06-29,Rohan Iyer,south,clothing,Winter Jacket,8.0,,18755.04,Cash
+2162,09-09-2024,Isha Rao,west,groceries,Wheat Flour 5kg,5.0,1650.97,8254.85,debit card
+1050,2024-07-20,Rohan Gupta,North,stationery,Sketch Pens,3.0,1274.37,3823.11,Net Banking
+1945,2024-02-10,Pooja Singh,West,furniture,Office Chair,,2457.91,9831.64,debit card
+1823,2024-04-19,Karan Verma,west,clothing,Winter Jacket,8.0,4214.72,33717.76,UPI
+1527,2024-02-06,Priya Nair,North,Furniture,Study Table,6.0,4741.59,28449.54,upi
+1686,2024-03-20,Rohan Gupta, North,ELECTRONICS,USB Cable,7.0,4613.84,32296.88,Cash
+1817,2024-02-12,Vivaan Kumar,EAST,GROCERIES,Basmati Rice 5kg,8.0,2159.27,17274.16,UPI
+1463,2024-05-13,Karan Joshi,West,furniture,Study Table,4.0,972.78,3891.12, Net Banking
+1905,2024-06-12,Meera Reddy,EAST,Stationery,Ball Pen Set,3.0,2683.34,8050.02,CASH
+1731,2024-02-25,Aarav Kumar,west,Electronics,USB Cable,5.0,2953.9,14769.5,Debit Card
+2138,2024-05-18,Isha Reddy,North ,Electronics,LED Monitor,,3870.46,15481.84,credit card
+1469,2024-04-15,Arjun Menon,north, Electronics,Bluetooth Speaker,8.0,3706.78,29654.24,net banking
+1034,2024-04-04,  Rahul Joshi  ,,FURNITURE,Bookshelf,2.0,242.87,485.74, Net Banking
+1417,2024-08-23,Neha Singh,West,groceries,Wheat Flour 5kg,7.0,4748.9,33242.3,Net Banking
+1248,2024-01-31,Rahul Reddy,South,electronics,Laptop Stand,2.0,1099.37,2198.74, Net Banking
+1628,2024-06-16,  Priya Gupta  ,north,furniture,Office Chair,4.0,2516.08,10064.32,CREDIT CARD
+1879,25-09-2024,Aditya Sharma, West,Stationery,Stapler,9.0,3897.07,35073.63,debit card
+2118,2024-09-15,Kabir Nair,NORTH,furniture,Sofa Set,2.0,2847.61,5695.22,UPI
+1905,2024-06-12,Meera Reddy,EAST,Stationery,Ball Pen Set,3.0,2683.34,8050.02,CASH
+1217,08-01-2024,Divya Gupta,SOUTH,electronics,Laptop Stand,9.0,3200.19,28801.71,UPI
+1108,2024-09-25,Kabir Kumar, North, Clothing ,Winter Jacket,9.0,4653.95,41885.55,CASH
+2139,2024-01-06,Rahul Singh,North,GROCERIES,Basmati Rice 5kg,1.0,567.31,567.31,upi
+1544,2024-10-23,Vivaan Nair,East,groceries,Wheat Flour 5kg,2.0,1256.36,2512.72,Credit Card
+1494,2024-01-10,,NORTH,Furniture,Office Chair,6.0,1791.83,10750.98,Net Banking
+1992,2024-05-26,Sneha Kumar,West,ELECTRONICS,Bluetooth Speaker,9.0,4963.32,44669.88,debit card
+1465,2024-03-06,Anaya Reddy,South,FURNITURE,Bed Frame,9.0,1821.91,16397.19,Net Banking
+1392,2024-03-26,,East,clothing,Sports Shoes,4.0,2485.67,9942.68, Net Banking
+1439,2024-10-17,,north,Stationery,File Folder,5.0,4110.25,20551.25, Net Banking
+1583,2024-05-11,Vivaan Nair,East,GROCERIES,Sugar 1kg,2.0,1806.91,3613.82,net banking
+1686,2024-03-20,Rohan Gupta, North,ELECTRONICS,USB Cable,7.0,4613.84,32296.88,Cash
+1327,2024-07-30,Isha Iyer,, Clothing ,Sports Shoes,5.0,4491.96,22459.8,CREDIT CARD
+1931,2024-06-30,Karan Joshi,west, Stationery,Sketch Pens,7.0,4768.18,33377.26,upi
+1466,2024-10-22,Karan Joshi,east,GROCERIES,Sugar 1kg,2.0,4284.98,,cash
+1554,12-05-2024,Karan Kumar,east, Electronics,USB Cable,3.0,1265.0,3795.0,Debit Card
+1062,,Sneha Nair,south,electronics,Laptop Stand,4.0,4261.55,17046.2,net banking
+1419,2024-05-13,Pooja Reddy,East, Clothing ,Denim Jeans,9.0,3736.45,33628.05,Debit Card
+1858,2024-01-10,Priya Reddy, West, Electronics,Wireless Mouse,9.0,,37748.07,upi
+1885,2024-08-25,Sneha Patel,West, Electronics,Laptop Stand,7.0,2191.38,15339.66,CASH
+1539,01-02-2024,Divya Rao,north,Groceries,Wheat Flour 5kg,1.0,4766.53,4766.53,Credit Card
+1156,,Isha Reddy,north,ELECTRONICS,Wireless Mouse,7.0,4714.82,33003.74,cash
+2020,2024-05-01,Kabir Verma,South, Clothing ,Cotton T-Shirt,9.0,976.4,8787.6,CASH
+1700,2024-03-27,Priya Verma,East, Stationery,Sketch Pens,1.0,4394.68,4394.68,Debit Card
+1083,2024-08-10,Sneha Gupta, West,clothing,Winter Jacket,7.0,4486.86,31408.02, Net Banking
+1667,2024-08-05,Sneha Singh,West,Stationery,Stapler,1.0,398.78,398.78,upi
+1367,2024-02-16,Aditya Gupta,east,Electronics,Bluetooth Speaker,4.0,2754.97,11019.88,net banking
+1612,2024-06-05,Karan Iyer,east,stationery,Ball Pen Set,7.0,3587.08,25109.56,Credit Card
+1349,2024-01-10,Priya Singh,North ,FURNITURE,Study Table,3.0,4526.58,13579.74,debit card
+1995,2024-10-26,Isha Reddy,west,Groceries,Wheat Flour 5kg,7.0,4756.03,33292.21,UPI
+2137,2024-03-07,Aarav Singh, South , Electronics,Wireless Mouse,1.0,2453.2,2453.2,Debit Card
+1167,2024-02-11,Arjun Reddy,West,Groceries,Cooking Oil 1L,5.0,4783.3,23916.5,Cash
+1919,02-06-2024,Karan Kumar,south, Clothing ,Cotton T-Shirt,5.0,3692.71,18463.55,UPI
+1977,2024-01-07,Aarav Iyer,North, Clothing ,Winter Jacket,7.0,1261.71,8831.97,cash
+1547,2024-09-11,Kabir Verma,SOUTH,Groceries,Sugar 1kg,8.0,4415.78,35326.24, Net Banking
+1205,2024-05-21,Meera Nair,east, Clothing ,Formal Shirt,4.0,1938.98,7755.92,Debit Card
+1948,2024-08-01,Vivaan Singh, West,Clothing,Cotton T-Shirt,9.0,2618.5,23566.5,Credit Card
+1606,2024-07-08,Kabir Nair,West,clothing,Cotton T-Shirt,2.0,3781.15,7562.3,debit card
+2136,2024-08-30,  Isha Iyer  ,North ,clothing,Winter Jacket,8.0,3193.37,25546.96,debit card
+1187,2024-04-15,Neha Singh, West,GROCERIES,Basmati Rice 5kg,6.0,1345.44,8072.64,net banking
+1701,2024-09-19,Vivaan Singh,East, Stationery,Stapler,,4259.07,4259.07,upi
+2066,2024-03-29,Rahul Patel,,clothing,Cotton T-Shirt,8.0,137.64,,Cash
+1010,2024-08-18,Neha Gupta,NORTH,ELECTRONICS,LED Monitor,4.0,4717.13,18868.52,upi
+1011,2024-02-13,Anaya Joshi,SOUTH, Electronics,Laptop Stand,4.0,4468.17,17872.68,upi
+1986,2024-03-24,Pooja Nair, South ,Clothing,Winter Jacket,1.0,1925.29,1925.29,upi
+2178,2024-05-29,Pooja Menon,SOUTH,Clothing,Formal Shirt,4.0,582.12,2328.48,Net Banking
+1631,2024-05-04,Anaya Iyer,East, Electronics,Bluetooth Speaker,,4416.92,4416.92,CREDIT CARD
+1806,2024-08-07,Anaya Menon,north,stationery,Stapler,9.0,4931.03,44379.27,Credit Card
+1556,2024-07-10,Pooja Rao,north,groceries,Cooking Oil 1L,3.0,1725.61,,CASH
+1290,06-05-2024,Kabir Gupta,EAST,Clothing,Denim Jeans,9.0,2198.4,19785.6,UPI
+1428,2024-08-10,Isha Gupta, South , Stationery,Stapler,9.0,801.84,7216.56,
+1562,2024-04-03,Isha Joshi,North ,Groceries,Basmati Rice 5kg,5.0,2945.41,14727.05,CASH
+1814,2024-07-10,Rohan Menon, South ,Electronics,Wireless Mouse,6.0,385.59,2313.54,upi
+2181,2024-03-12,Arjun Reddy, South ,ELECTRONICS,Wireless Mouse,3.0,3677.97,11033.91,upi
+1778,2024-03-29,Divya Joshi,south,Stationery,Ball Pen Set,4.0,698.11,2792.44,cash
+1946,2024-03-18,Anaya Reddy,South,Furniture,Sofa Set,2.0,2620.44,5240.88,net banking
+1657,2024-07-09,  Aarav Verma  , South ,GROCERIES,Basmati Rice 5kg,3.0,3973.68,11921.04,UPI
+1764,2024-01-28,Aarav Reddy,NORTH, Clothing ,Formal Shirt,2.0,1034.51,2069.02,CASH
+1152,2024-09-15,Rahul Rao,EAST,stationery,Ball Pen Set,-6.0,3363.96,20183.76,upi
+1113,2024-05-13,Kabir Sharma,EAST,stationery,File Folder,3.0,1299.92,3899.76,net banking
+1851,2024-04-21,Karan Iyer, North,GROCERIES,Cooking Oil 1L,1.0,3138.25,3138.25,UPI
+1424,2024-08-31,  Divya Kumar  ,East,Electronics,USB Cable,2.0,1452.26,2904.52,
+2015,2024-09-02,Neha Iyer,South,Stationery,Stapler,8.0,3080.43,,Debit Card
+1131,2024-06-12,Meera Joshi,EAST,stationery,Stapler,7.0,2296.26,16073.82,CREDIT CARD
+1462,27-04-2024,Isha Singh, North,Clothing,Formal Shirt,7.0,1729.14,12103.98,debit card
+1918,22-06-2024,,SOUTH, Electronics,Wireless Mouse,4.0,4125.57,16502.28,Cash
+1001,2024-04-12,  Meera Gupta  ,EAST,Groceries,Tea Powder 250g,,544.88,1634.64,CASH
+1988,2024-02-27,Priya Verma,south,clothing,Winter Jacket,,2840.83,11363.32,UPI
+1997,04-08-2024,Pooja Joshi,west, Stationery,Stapler,4.0,962.62,3850.48,UPI
+1926,2024-07-04,Rahul Kumar,west, Stationery,Notebook Pack,3.0,2915.74,8747.22,Credit Card
+2035,2024-10-15,Aditya Iyer,East,Groceries,Basmati Rice 5kg,4.0,4767.73,19070.92,Cash
+1704,2024-05-20,Aarav Verma,EAST,Furniture,Sofa Set,2.0,1334.27,2668.54,Debit Card
+1715,2024-05-07,Vivaan Patel,West,ELECTRONICS,Laptop Stand,5.0,865.35,4326.75,credit card
+1958,2024-04-14,,East,Clothing,Winter Jacket,3.0,4897.35,14692.05,UPI
+1412,2024-04-01,Vivaan Menon,EAST,Furniture,Sofa Set,3.0,1689.18,5067.54,upi
+1323,2024-02-28,Rohan Patel,north,furniture,Bookshelf,9.0,3260.76,29346.84,UPI
+1002,2024-01-22,  Rohan Sharma  , West,GROCERIES,Cooking Oil 1L,9.0,1491.58,13424.22,upi
+2042,2024-07-16,Aditya Reddy,South,furniture,Study Table,4.0,3710.58,14842.32,upi
+1436,2024-04-25,  Anaya Singh  ,east,stationery,Stapler,7.0,3079.44,21556.08,credit card
+1453,2024-05-09,Arjun Gupta,,electronics,LED Monitor,7.0,,29080.1,CASH
+1039,2024-02-22,Kabir Gupta,North ,Clothing,Winter Jacket,7.0,3917.42,27421.94,upi
+1184,2024-03-01,Divya Gupta,EAST,Groceries,Wheat Flour 5kg,2.0,868.21,1736.42,credit card
+1218,2024-05-06,Priya Sharma,SOUTH,GROCERIES,Cooking Oil 1L,4.0,1876.81,7507.24,debit card
+1714,15-07-2024,  Neha Iyer  ,north,Groceries,Tea Powder 250g,3.0,267.04,801.12,Debit Card
+1307,2024-05-26,  Karan Iyer  ,SOUTH,GROCERIES,Wheat Flour 5kg,2.0,2052.61,4105.22,CREDIT CARD
+2004,2024-09-27,Isha Nair,,stationery,Stapler,4.0,3981.11,15924.44,UPI
+1550,2024-08-22,Karan Sharma,north,Stationery,File Folder,2.0,1061.07,2122.14,CASH
+1314,2024-05-25,Divya Patel,west,Furniture,Study Table,1.0,1396.13,1396.13,CASH
+1909,2024-06-30,Rohan Rao,West,groceries,Sugar 1kg,,4667.26,42005.34,credit card
+1332,2024-08-13,Rohan Singh,East,furniture,Office Chair,9.0,994.09,8946.81,Debit Card
+1037,12-10-2024,Karan Kumar, North,Stationery,File Folder,1.0,2694.92,2694.92,net banking
+1111,29-02-2024,Aditya Joshi,,FURNITURE,Office Chair,5.0,557.42,2787.1,debit card
+1786,2024-06-05,Neha Patel,North ,Furniture,Sofa Set,4.0,4261.35,17045.4,debit card
+2129,2024-03-07,Divya Sharma,east,clothing,Formal Shirt,-9.0,3026.77,27240.93,upi
+2011,2024-01-14,Rahul Kumar,East,Furniture,Study Table,5.0,567.14,2835.7,Debit Card
+1802,2024-03-23,Divya Verma,,Stationery,Notebook Pack,3.0,4430.83,13292.49,UPI
+1854,2024-08-23,Vivaan Verma,North,Clothing,Cotton T-Shirt,2.0,,1434.38, Net Banking
+1578,2024-02-12,Aarav Sharma,NORTH,Furniture,Study Table,2.0,4433.52,8867.04,cash
+2037,2024-07-08,Isha Rao,West,electronics,Bluetooth Speaker,6.0,2837.83,17026.98,cash
+1434,2024-10-09,Meera Patel,east, Clothing ,Formal Shirt,1.0,2403.6,2403.6, Net Banking
+1164,2024-01-14,Anaya Nair,east,Stationery,Sketch Pens,7.0,3681.39,25769.73,cash
+1264,11-09-2024,Pooja Joshi, North,furniture,Bed Frame,5.0,1149.28,5746.4,UPI
+1232,2024-06-02,Isha Iyer,SOUTH,FURNITURE,Bed Frame,4.0,4324.56,17298.24,credit card
+1303,2024-06-23,Rahul Kumar, West, Clothing ,Winter Jacket,1.0,2173.27,2173.27,cash
+1176,2024-07-02,Rohan Sharma,,GROCERIES,Tea Powder 250g,3.0,1522.86,4568.58,Cash
+1979,29-02-2024,,West,clothing,Cotton T-Shirt,9.0,2187.08,19683.72,CASH
+1150,06-07-2024,  Karan Singh  ,north, Stationery,Notebook Pack,3.0,3035.94,9107.82,Cash
+1291,30-07-2024,Arjun Rao,East,GROCERIES,Basmati Rice 5kg,8.0,3287.27,26298.16,CREDIT CARD
+1072,2024-09-17,Meera Singh,north, Stationery,File Folder,4.0,3625.15,14500.6,UPI
+1169,2024-03-27,Isha Gupta,West,ELECTRONICS,Wireless Mouse,5.0,286.76,1433.8, Net Banking
+1456,09-05-2024,Pooja Menon,West,ELECTRONICS,USB Cable,4.0,0.0,10442.4,Credit Card
+1090,2024-04-22,Pooja Reddy,east,stationery,Stapler,7.0,3071.5,21500.5,CASH
+1118,2024-08-01,Arjun Nair,west, Electronics,LED Monitor,6.0,1663.33,9979.98,upi
+2019,2024-08-07,Karan Verma,west,Clothing,Formal Shirt,4.0,150.39,601.56,net banking
+1322,2024-06-14,Divya Reddy, South ,FURNITURE,Bed Frame,9.0,2544.82,22903.38,Credit Card
+1984,2024-01-27,  Anaya Patel  ,EAST,clothing,Formal Shirt,2.0,149.12,298.24,upi
+1460,2024-02-16,Meera Singh,EAST,GROCERIES,Cooking Oil 1L,-9.0,1604.52,14440.68,upi
+1812,28-01-2024,Kabir Menon,North , Stationery,File Folder,3.0,1612.49,4837.47,net banking
+2140,2024-06-30,Pooja Nair, North,Electronics,Laptop Stand,4.0,2690.87,10763.48,Credit Card
+1928,2024-02-22,Rahul Singh, North,electronics,LED Monitor,4.0,1385.49,,upi
+1242,2024-10-16,Anaya Patel,EAST,GROCERIES,Tea Powder 250g,2.0,4127.7,8255.4,Debit Card
+1881,2024-08-29,Arjun Rao,North,furniture,Bed Frame,5.0,797.03,3985.15,upi
+1703,2024-02-11,Neha Reddy,EAST, Stationery,Ball Pen Set,1.0,3945.53,3945.53,debit card
+1896,2024-02-21,Priya Iyer,North,Stationery,Notebook Pack,7.0,3699.28,25894.96,debit card
+1693,2024-06-19,Priya Verma,East, Electronics,Laptop Stand,4.0,1529.37,6117.48,net banking
+1271,24-01-2024,Meera Reddy,EAST,stationery,Notebook Pack,8.0,3290.52,26324.16,Cash
+1112,2024-07-28,Meera Menon,SOUTH,Furniture,Office Chair,2.0,4951.23,9902.46,debit card
+1596,20-05-2024,Aarav Verma, West,GROCERIES,Basmati Rice 5kg,2.0,2931.62,5863.24,UPI
+1517,2024-08-26,Sneha Verma,west,stationery,Notebook Pack,5.0,220.17,1100.85,Credit Card
+1227,2024-04-18,Kabir Reddy,North ,Electronics,Wireless Mouse,6.0,2729.97,,Net Banking
+1497,2024-04-29,Anaya Gupta,south,Groceries,Sugar 1kg,5.0,2920.16,14600.8,Credit Card
+1499,2024-03-27,Rohan Sharma,north, Stationery,Ball Pen Set,9.0,80.61,725.49,CASH
+1872,2024-08-05,Meera Iyer,North,Stationery,Sketch Pens,4.0,4405.27,17621.08,credit card
+2065,2024-09-02,Arjun Sharma,south,Electronics,Laptop Stand,2.0,1694.78,3389.56,CREDIT CARD
+1196,2024-07-28,Aditya Singh,north,GROCERIES,Tea Powder 250g,4.0,2811.21,11244.84,CREDIT CARD
+1337,2024-10-13,Anaya Sharma,East, Clothing ,Denim Jeans,5.0,916.86,4584.3,Cash
+1820,2024-02-28,Aarav Gupta,North ,stationery,Stapler,6.0,233.41,1400.46,Credit Card
+1914,2024-06-12,Aditya Iyer, North,electronics,LED Monitor,1.0,3935.17,3935.17,net banking
+1860,14-10-2024,Aarav Iyer,SOUTH,groceries,Tea Powder 250g,6.0,2707.5,16245.0,credit card
+1138,,Pooja Gupta,east,ELECTRONICS,USB Cable,2.0,4997.1,9994.2,Net Banking
+1859,2024-04-21,Neha Singh,east,electronics,Bluetooth Speaker,3.0,2051.6,,UPI
+1529,2024-01-25,Neha Verma,East,GROCERIES,Basmati Rice 5kg,9.0,,38700.63,
+1508,2024-09-08,Aditya Iyer,west,furniture,Office Chair,7.0,2505.41,17537.87,credit card
+1772,2024-10-17,Rohan Iyer, North,stationery,Sketch Pens,4.0,3964.71,15858.84,net banking
+1394,2024-04-07,Kabir Nair,south,clothing,Denim Jeans,3.0,3462.09,10386.27,Cash
+1383,2024-02-08,Vivaan Reddy,west,ELECTRONICS,Bluetooth Speaker,2.0,,4321.34,credit card
+1222,2024-03-13,Rahul Patel,west,clothing,Denim Jeans,5.0,4315.63,21578.15,CASH
+1410,2024-04-22,Arjun Nair,east, Stationery,Notebook Pack,5.0,2283.41,11417.05,debit card
+1678,2024-08-09,Rohan Nair,west,Groceries,Cooking Oil 1L,7.0,4320.72,30245.04,Cash
+1818,2024-03-07,Priya Reddy,west,Stationery,Sketch Pens,9.0,550.09,4950.81,credit card
+1329,2024-09-27,Pooja Reddy,South,groceries,Cooking Oil 1L,5.0,2672.91,13364.55,Debit Card
+1013,2024-02-21,Priya Sharma,South,Groceries,Wheat Flour 5kg,7.0,2511.38,17579.66,Credit Card
+1939,2024-05-26,Isha Patel,west,groceries,Tea Powder 250g,5.0,1001.26,5006.3,debit card
+1084,2024-01-02,Anaya Verma, West,stationery,Sketch Pens,1.0,4096.35,4096.35, Net Banking
+1207,2024-10-01,  Karan Kumar  ,east,Stationery,Notebook Pack,4.0,607.27,2429.08,UPI
+1104,03-08-2024,Vivaan Sharma,east,Clothing,Denim Jeans,3.0,4088.37,12265.11,debit card
+1310,2024-08-22,Pooja Menon,East,Clothing,Denim Jeans,2.0,3325.34,6650.68,CASH
+1800,2024-02-21,  Arjun Gupta  ,EAST,GROCERIES,Wheat Flour 5kg,9.0,3297.92,29681.28, Net Banking
+1735,2024-08-19,  Divya Patel  ,north, Clothing ,Formal Shirt,9.0,,39738.78,debit card
+2109,2024-07-05,Vivaan Joshi, West,groceries,Tea Powder 250g,5.0,4989.03,24945.15,debit card
+1181,2024-01-04,Karan Patel,,ELECTRONICS,Laptop Stand,3.0,371.03,1113.09,credit card
+1962,2024-02-18,Karan Nair, North,FURNITURE,Bed Frame,1.0,3943.42,3943.42,credit card
+2179,2024-09-10,Rohan Reddy,west,stationery,Ball Pen Set,2.0,3778.34,7556.68,Credit Card
+1498,2024-02-09,Isha Kumar,South,stationery,Sketch Pens,3.0,3663.51,10990.53,Net Banking
+1317,2024-09-11,Meera Singh,west,furniture,Office Chair,7.0,4980.98,34866.86,cash
+1142,2024-01-12,Divya Kumar,North ,FURNITURE,Bed Frame,-5.0,,10120.85, Net Banking
+2072,2024-09-07,Divya Kumar,SOUTH,groceries,Cooking Oil 1L,7.0,3124.94,21874.58,
+1328,2024-09-29,Karan Joshi,,stationery,File Folder,3.0,2781.79,8345.37, Net Banking
+1661,2024-06-20,Pooja Rao,SOUTH,ELECTRONICS,Bluetooth Speaker,8.0,2277.76,18222.08,credit card
+1347,2024-07-04,Neha Iyer,EAST, Electronics,LED Monitor,3.0,754.16,2262.48,UPI
+1211,2024-06-22,Sneha Joshi,East,electronics,Laptop Stand,9.0,1737.04,15633.36,upi
+1568,2024-07-20,Priya Rao, West,stationery,Ball Pen Set,8.0,4748.94,37991.52,Credit Card
+1143,2024-04-16,Rahul Gupta,East,FURNITURE,Bed Frame,7.0,4488.74,31421.18,Cash
+1515,2024-01-31,Isha Singh,west,Furniture,Study Table,7.0,1517.4,10621.8,Debit Card
+1363,2024-10-12,Rahul Kumar,East,Furniture,Bed Frame,6.0,2679.91,16079.46,Debit Card
+1005,2024-08-05,Aditya Verma,west,FURNITURE,Study Table,2.0,2005.99,4011.98, Net Banking
+1045,2024-09-15,Rohan Nair, North,furniture,Office Chair,7.0,274.96,1924.72,credit card
+1282,2024-04-27,Neha Gupta,north, Electronics,Laptop Stand,8.0,3929.61,31436.88,UPI
+1203,07-05-2024,Meera Patel,West,ELECTRONICS,LED Monitor,3.0,3486.05,10458.15,credit card
+1889,2024-02-27,Arjun Verma,NORTH,GROCERIES,Cooking Oil 1L,4.0,0.0,7390.04,Credit Card
+1359,2024-01-05,Vivaan Rao,NORTH,stationery,Ball Pen Set,4.0,1286.37,5145.48,credit card
+1564,2024-03-17,Karan Verma,West,GROCERIES,Basmati Rice 5kg,2.0,3498.94,6997.88,Debit Card
+1815,2024-02-02,Meera Patel, South ,Stationery,Sketch Pens,5.0,4508.3,22541.5,Cash
+1372,2024-10-18,Aarav Singh,north,stationery,Sketch Pens,5.0,483.58,2417.9,Net Banking
+1943,15-02-2024,Vivaan Sharma,east,GROCERIES,Basmati Rice 5kg,1.0,2802.46,2802.46,CASH
+1933,2024-06-07,Kabir Iyer,NORTH,Groceries,Cooking Oil 1L,9.0,4699.71,42297.39,CASH
+2033,2024-09-21,Aditya Singh,East, Clothing ,Winter Jacket,7.0,2227.87,15595.09,net banking
+1238,21-06-2024,Neha Joshi, West, Clothing ,Formal Shirt,2.0,80.14,160.28,cash
+1976,03-07-2024,Neha Singh,south, Clothing ,Denim Jeans,3.0,1081.39,3244.17,debit card
+1684,2024-08-17,Karan Reddy,west,furniture,Office Chair,8.0,4947.28,39578.24,cash
+1274,2024-02-16,Isha Kumar,west,Stationery,Notebook Pack,6.0,2058.47,12350.82,cash
+1855,2024-10-01,Vivaan Kumar, West,Electronics,Wireless Mouse,8.0,1133.9,9071.2,net banking
+1633,2024-03-10,Isha Joshi,North,groceries,Tea Powder 250g,5.0,1461.67,7308.35,Credit Card
+1195,2024-06-26,Karan Kumar,SOUTH,groceries,Wheat Flour 5kg,3.0,2233.31,6699.93,upi
+1514,2024-05-07,Meera Nair,North ,stationery,Ball Pen Set,3.0,2398.45,7195.35,
+1615,2024-06-02,  Karan Kumar  ,North,groceries,Tea Powder 250g,7.0,2771.33,19399.31,Net Banking
+1432,2024-01-26,  Neha Singh  ,EAST, Stationery,Notebook Pack,,1564.93,4694.79,credit card
+1675,07-02-2024,Meera Nair,EAST,Furniture,Office Chair,,3077.7,27699.3,Net Banking
+1971,2024-01-28,Priya Verma, West,groceries,Sugar 1kg,7.0,2120.41,14842.87,UPI
+1210,2024-06-20,Rohan Iyer,West,Stationery,Stapler,1.0,3700.95,3700.95,UPI
+1163,2024-08-08,Rohan Patel,east,GROCERIES,Sugar 1kg,4.0,3295.83,13183.32,credit card
+1636,2024-03-05,Divya Nair,EAST,Electronics,Bluetooth Speaker,1.0,3457.37,, Net Banking
+2068,2024-01-10,Rohan Patel,south, Electronics,LED Monitor,6.0,4295.06,25770.36,CREDIT CARD
+2012,2024-07-22,Meera Sharma,west,GROCERIES,Wheat Flour 5kg,-9.0,3380.94,30428.46,Debit Card
+1088,2024-01-27,Divya Nair, West, Electronics,Bluetooth Speaker,9.0,1369.17,12322.53,net banking
+1346,2024-03-08,  Isha Reddy  ,SOUTH,groceries,Cooking Oil 1L,6.0,1423.45,,
+1952,2024-02-18,Rohan Reddy, West,electronics,USB Cable,6.0,3420.6,20523.6,net banking
+1718,2024-06-05,Divya Rao, West, Clothing ,Denim Jeans,5.0,414.14,2070.7,UPI
+1191,2024-02-12,Anaya Rao,North,Electronics,Laptop Stand,9.0,3968.91,35720.19,debit card
+1753,2024-02-26,, South ,Groceries,Wheat Flour 5kg,1.0,1823.89,1823.89,Credit Card
+1179,2024-08-30,Priya Menon,NORTH,Electronics,Bluetooth Speaker,7.0,2378.08,16646.56,credit card
+1769,2024-02-27,Rohan Rao,East, Clothing ,Denim Jeans,6.0,857.42,5144.52,UPI
+1557,2024-10-20,Pooja Sharma,South,Clothing,Denim Jeans,7.0,713.42,4993.94,CREDIT CARD
+1894,2024-02-29,Rahul Verma,east,Clothing,Cotton T-Shirt,8.0,2578.16,20625.28,net banking
+1393,,Divya Patel, West,FURNITURE,Study Table,9.0,475.86,4282.74,CASH
+1506,2024-06-07,  Kabir Nair  ,West,electronics,LED Monitor,,641.68,4491.76,Debit Card
+1344,2024-02-25,Rahul Gupta,,Electronics,Wireless Mouse,6.0,1861.13,11166.78,Debit Card
+1871,2024-08-16,,East,electronics,USB Cable,5.0,3624.38,18121.9,net banking
+1745,2024-08-09,Rohan Menon,EAST, Stationery,Ball Pen Set,3.0,1333.12,3999.36,debit card
+1887,2024-10-26,Aarav Nair,South,Electronics,Laptop Stand,2.0,3506.17,7012.34,Debit Card
+2198,2024-10-26,Aarav Rao, North,Clothing,Cotton T-Shirt,5.0,3135.12,15675.6,CREDIT CARD
+2057,,Priya Iyer,SOUTH, Stationery,Notebook Pack,8.0,143.42,1147.36,CREDIT CARD
+1866,2024-02-07,Aditya Reddy,West, Electronics,LED Monitor,5.0,3621.48,18107.4,credit card
+1512,2024-09-14,Isha Sharma,west, Electronics,LED Monitor,9.0,3899.7,35097.3,CREDIT CARD
+2028,2024-04-18,Karan Iyer,east,clothing,Winter Jacket,6.0,516.14,3096.84,credit card
+1440,2024-03-21,Neha Nair,North ,FURNITURE,Bed Frame,7.0,4235.98,29651.86,Debit Card
+1729,2024-08-21,Aarav Reddy,North, Clothing ,Formal Shirt,3.0,4673.06,14019.18,upi
+1472,2024-08-15,, South ,Groceries,Basmati Rice 5kg,5.0,4035.61,20178.05,debit card
+1399,2024-06-17,Vivaan Sharma,East,electronics,Bluetooth Speaker,9.0,3028.94,27260.46,credit card
+2157,2024-08-27,Divya Kumar,,furniture,Sofa Set,8.0,4897.78,39182.24,Net Banking
+1036,2024-07-10,Arjun Singh,, Electronics,LED Monitor,3.0,4953.0,14859.0,
+1206,2024-05-29,Sneha Patel,NORTH,GROCERIES,Basmati Rice 5kg,9.0,1496.48,13468.32,debit card
+1609,2024-08-15,  Isha Reddy  ,NORTH,furniture,Bookshelf,9.0,1432.76,12894.84,UPI
+2085,2024-09-07,Anaya Gupta,east,stationery,Notebook Pack,9.0,1118.09,10062.81,UPI
+1876,29-06-2024,,South, Clothing ,Sports Shoes,5.0,3612.49,18062.45,debit card
+1044,2024-03-20,Anaya Gupta, South ,Electronics,Laptop Stand,6.0,4626.98,27761.88,debit card
+1262,2024-10-11,Anaya Iyer,SOUTH,Furniture,Study Table,2.0,3506.64,,upi
+2159,2024-05-22,Neha Sharma,West,FURNITURE,Bookshelf,2.0,4362.13,8724.26,UPI
+1430,2024-02-04,  Anaya Patel  ,EAST,electronics,LED Monitor,7.0,758.65,5310.55,CREDIT CARD
+1229,2024-05-04,Aditya Singh,north,GROCERIES,Wheat Flour 5kg,3.0,795.08,2385.24,upi
+1725,2024-10-24,Anaya Verma,,Electronics,Bluetooth Speaker,1.0,0.0,686.69,upi
+1006,06-10-2024,,West,Electronics,Laptop Stand,9.0,1440.63,,Net Banking
+1158,2024-06-11,Aditya Gupta,,clothing,Winter Jacket,2.0,811.27,1622.54,credit card
+1857,2024-04-27,Aditya Kumar,North,stationery,Sketch Pens,1.0,3376.12,3376.12,CREDIT CARD
+1329,2024-09-27,Pooja Reddy,South,groceries,Cooking Oil 1L,5.0,2672.91,13364.55,Debit Card
+2161,10-07-2024,Aditya Nair,north,GROCERIES,Basmati Rice 5kg,8.0,487.15,3897.2,cash
+1586,12-10-2024,Pooja Rao,East,groceries,Tea Powder 250g,6.0,825.23,4951.38,CREDIT CARD
+1728,2024-08-15,Vivaan Nair,NORTH,clothing,Sports Shoes,9.0,3210.35,28893.15,debit card
+1319,17-10-2024,Rohan Iyer,east,clothing,Winter Jacket,6.0,0.0,727.14,Cash
+1630,2024-05-11,Arjun Rao,South,Groceries,Sugar 1kg,5.0,2837.66,14188.3,cash
+2154,2024-02-05,Kabir Verma,East, Stationery,Notebook Pack,3.0,265.63,796.89,CREDIT CARD
+1035,2024-07-14,Isha Kumar,SOUTH,Furniture,Study Table,-5.0,1774.27,8871.35,debit card
+1313,24-08-2024,Arjun Singh, South ,stationery,Sketch Pens,2.0,2153.01,4306.02,CASH
+1315,2024-04-19,Pooja Joshi,south, Stationery,Notebook Pack,4.0,4127.65,16510.6,
+1076,2024-05-16,Meera Gupta,east,Electronics,Wireless Mouse,4.0,3949.56,15798.24,CASH
+1174,2024-01-18,Anaya Kumar,West,clothing,Denim Jeans,5.0,3787.46,18937.3,credit card
+1095,2024-09-06,Rohan Nair,,FURNITURE,Office Chair,7.0,218.03,1526.21,Debit Card
+1052,2024-07-25,Pooja Patel,north, Stationery,Sketch Pens,5.0,3120.53,15602.65,CREDIT CARD
+1552,2024-04-13,Karan Patel,East,Furniture,Bed Frame,2.0,4653.18,9306.36,cash
+1789,2024-05-07,  Isha Reddy  ,south,ELECTRONICS,LED Monitor,4.0,2098.93,8395.72,Net Banking
+2117,2024-09-30,Sneha Rao,East, Clothing ,Sports Shoes,9.0,1354.04,12186.36,CREDIT CARD
+1832,2024-02-17,Vivaan Iyer,west,stationery,Sketch Pens,8.0,602.33,4818.64,upi
+1826,2024-04-25,  Aarav Kumar  ,,Stationery,Stapler,2.0,2821.13,5642.26,net banking
+1420,2024-04-26,  Rohan Nair  ,east,Stationery,Notebook Pack,1.0,3485.39,3485.39,upi
+1748,2024-05-18,Neha Verma,West,ELECTRONICS,Bluetooth Speaker,1.0,4616.73,4616.73,Credit Card
+1221,2024-07-31,  Aarav Patel  ,East,ELECTRONICS,LED Monitor,1.0,1119.45,1119.45,Cash
+1509,2024-01-03,Rohan Verma,EAST,FURNITURE,Bed Frame,6.0,3401.87,20411.22,Debit Card
+1711,2024-07-01,Divya Gupta,south,Stationery,Sketch Pens,8.0,921.4,7371.2,CREDIT CARD
+1913,2024-05-16,Aarav Kumar,east,Groceries,Tea Powder 250g,4.0,2611.14,10444.56,Credit Card
+1608,2024-01-24,, West,electronics,Wireless Mouse,7.0,177.9,1245.3,
+1388,2024-07-08,,West, Clothing ,Cotton T-Shirt,7.0,4085.62,28599.34,CASH
+1094,2024-07-18,, North, Clothing ,Sports Shoes,9.0,4521.65,40694.85, Net Banking
+1428,2024-08-10,Isha Gupta, South , Stationery,Stapler,9.0,801.84,7216.56,
+1752,2024-04-23,Aarav Rao,east,Clothing,Winter Jacket,3.0,2282.38,6847.14,CREDIT CARD
+2046,,Karan Menon,NORTH,furniture,Bookshelf,3.0,2575.57,7726.71,credit card
+1652,2024-09-05,Divya Nair,South,ELECTRONICS,Laptop Stand,6.0,1497.95,8987.7,upi
+1149,2024-03-18,Divya Kumar,west, Stationery,Sketch Pens,9.0,2509.0,22581.0,CASH
+1754,2024-04-14,Rohan Gupta,West,Groceries,Sugar 1kg,2.0,2431.57,4863.14,cash
+1483,2024-04-17,Priya Menon,South,Groceries,Tea Powder 250g,5.0,4977.78,24888.9,Credit Card
+1403,2024-03-10,Rahul Nair,SOUTH,Electronics,Bluetooth Speaker,8.0,4018.34,32146.72,debit card
+1250,2024-01-13,Kabir Iyer,north,Electronics,LED Monitor,9.0,4125.38,37128.42,upi
+1341,2024-04-21,Neha Gupta,EAST,FURNITURE,Sofa Set,7.0,3250.67,22754.69,Net Banking
+1978,2024-07-30,Isha Reddy,SOUTH, Stationery,Ball Pen Set,5.0,3569.1,17845.5,debit card
+1201,2024-02-10,Priya Verma,north,FURNITURE,Office Chair,3.0,2279.24,6837.72,Cash
+1910,2024-01-17,Neha Sharma,East,GROCERIES,Sugar 1kg,9.0,2898.83,26089.47,Debit Card
+1092,08-05-2024,  Meera Sharma  ,north,Furniture,Sofa Set,9.0,3539.38,31854.42,CREDIT CARD
+1733,2024-08-16,Aditya Sharma,South,furniture,Bed Frame,6.0,3474.73,20848.38,net banking
+1541,23-04-2024,Neha Iyer,east,electronics,LED Monitor,6.0,133.72,802.32,CASH
+1692,2024-09-15,Kabir Reddy,East,GROCERIES,Tea Powder 250g,8.0,919.79,,upi
+1585,18-03-2024,Divya Kumar,NORTH,clothing,Denim Jeans,9.0,2345.86,21112.74,
+1443,2024-01-18,Rahul Singh,South,FURNITURE,Study Table,6.0,1739.16,,CREDIT CARD
+1610,2024-01-15,Aditya Verma,EAST,GROCERIES,Cooking Oil 1L,9.0,820.68,7386.12,Cash
+1745,2024-08-09,Rohan Menon,EAST, Stationery,Ball Pen Set,3.0,1333.12,3999.36,debit card
+1281,2024-05-03,Isha Verma,west,Clothing,Denim Jeans,-1.0,2766.85,2766.85,CASH
+1411,2024-06-02,Aarav Joshi, West,ELECTRONICS,Bluetooth Speaker,9.0,872.07,7848.63,credit card
+1968,2024-07-31,Pooja Gupta,North,Electronics,USB Cable,7.0,4437.56,31062.92,cash
+2079,2024-06-05,Meera Singh, West,Groceries,Tea Powder 250g,5.0,,22519.05,Cash
+1569,2024-01-21,Isha Sharma,West,Clothing,Denim Jeans,2.0,1677.36,3354.72,upi
+1953,2024-03-19,Rahul Verma,West,Stationery,Stapler,7.0,1450.59,10154.13,Credit Card
+1695,2024-01-01,Divya Menon, West,Electronics,USB Cable,-3.0,2626.26,7878.78,
+1449,2024-08-06,Aarav Iyer, North,GROCERIES,Tea Powder 250g,5.0,4305.24,21526.2,Net Banking
+1688,2024-02-27,Sneha Patel, North,FURNITURE,Office Chair,8.0,1384.69,11077.52,Debit Card
+1336,2024-07-26,Sneha Verma,east, Clothing ,Winter Jacket,6.0,3039.06,18234.36,net banking
+1643,2024-01-23,Divya Kumar,East,Furniture,Office Chair,9.0,939.27,8453.43,
+1315,2024-04-19,Pooja Joshi,south, Stationery,Notebook Pack,4.0,4127.65,16510.6,
+1783,2024-07-25,Aditya Kumar,north,clothing,Cotton T-Shirt,2.0,2924.65,5849.3,UPI
+1961,2024-01-13,Neha Kumar,South,Clothing,Denim Jeans,2.0,1442.24,2884.48,Net Banking
+2199,2024-09-29,Arjun Verma,east,FURNITURE,Office Chair,9.0,1588.69,14298.21,UPI
+2196,2024-09-27,Kabir Nair,,Clothing,Winter Jacket,7.0,3141.36,21989.52,CASH
+1507,2024-04-17,Divya Gupta,EAST,electronics,Wireless Mouse,2.0,83.64,167.28,upi
+2091,2024-03-24,Rahul Joshi,SOUTH,Groceries,Sugar 1kg,4.0,2868.69,11474.76,Debit Card
+1134,2024-10-11,Priya Rao,east,Furniture,Office Chair,1.0,654.44,654.44,Net Banking
+1093,10-04-2024,Anaya Iyer,east,Groceries,Sugar 1kg,1.0,727.25,727.25,Debit Card
+1835,2024-07-06,Aditya Reddy,south, Stationery,Notebook Pack,9.0,4324.71,38922.39,upi
+1593,2024-06-25,Kabir Joshi, North,ELECTRONICS,Wireless Mouse,1.0,4895.65,4895.65,Cash
+1165,2024-03-05,Meera Patel,South,Stationery,Stapler,5.0,4179.8,20899.0,Debit Card
+2082,2024-10-14,  Karan Rao  ,west, Electronics,Wireless Mouse,1.0,1747.32,1747.32,debit card
+1395,2024-06-02,Karan Reddy,SOUTH, Clothing ,Winter Jacket,6.0,2804.5,16827.0,Cash
+2088,2024-05-31,Pooja Gupta,North ,GROCERIES,Cooking Oil 1L,4.0,1342.58,5370.32, Net Banking
+2190,,Aarav Nair,South,Furniture,Bed Frame,6.0,4779.3,28675.8, Net Banking
+1576,2024-06-29,Anaya Iyer,EAST, Clothing ,Formal Shirt,7.0,361.39,2529.73,
+1574,2024-05-09,Vivaan Menon, North,clothing,Sports Shoes,4.0,556.54,,net banking
+2153,2024-03-14,  Divya Iyer  ,West,GROCERIES,Sugar 1kg,9.0,4146.03,37314.27,Credit Card
+1279,2024-08-03,  Rahul Patel  ,North,Clothing,Denim Jeans,3.0,3545.66,,debit card
+1736,2024-05-25,Divya Verma, West,electronics,LED Monitor,4.0,1821.31,7285.24,upi
+2076,2024-06-26,Aditya Gupta, West,Electronics,Laptop Stand,5.0,2477.23,12386.15,Credit Card
+1280,2024-03-20,Isha Joshi, West,clothing,Sports Shoes,9.0,828.5,7456.5,cash
+1640,2024-01-08,Rahul Gupta, West,electronics,Laptop Stand,5.0,824.82,4124.1,Debit Card
+1338,2024-04-23,Aditya Rao,North ,Groceries,Sugar 1kg,1.0,3155.28,3155.28,net banking
+1228,2024-04-18,Isha Rao,East,stationery,Sketch Pens,3.0,927.0,2781.0,CASH
+1699,2024-06-07,Rohan Nair,North,Clothing,Cotton T-Shirt,9.0,2933.72,26403.48,net banking
+1009,2024-09-11,Divya Patel,north,stationery,Sketch Pens,7.0,250.15,1751.05,Net Banking
+1086,2024-02-09,Aarav Kumar,,Clothing,Cotton T-Shirt,2.0,3185.72,6371.44,cash
+2089,2024-09-11,  Karan Nair  ,east,Stationery,File Folder,7.0,784.51,5491.57,credit card
+1955,2024-03-05,Vivaan Singh,east,Stationery,File Folder,9.0,1409.13,, Net Banking
+1069,23-01-2024,Rahul Nair,South,FURNITURE,Office Chair,1.0,1199.45,1199.45,CASH
+2145,2024-09-17,Pooja Kumar,east,groceries,Cooking Oil 1L,5.0,134.9,674.5,UPI
+1097,2024-02-08,Karan Patel,West,stationery,Sketch Pens,8.0,2720.48,21763.84,Debit Card
+1342,2024-05-16,Arjun Reddy, South , Stationery,File Folder,6.0,4982.17,29893.02,CREDIT CARD
+1122,2024-05-02,Rahul Iyer,West,GROCERIES,Basmati Rice 5kg,6.0,2994.14,17964.84,CASH
+1157,2024-02-11,Anaya Sharma, West,groceries,Tea Powder 250g,6.0,4096.38,24578.28,debit card
+2090,2024-04-21,Anaya Verma,East,FURNITURE,Bed Frame,9.0,1380.2,12421.8,credit card
+1998,2024-08-17,Isha Sharma,east,stationery,Sketch Pens,2.0,3822.25,7644.5,debit card
+1025,2024-02-05,  Anaya Rao  , North, Clothing ,Denim Jeans,4.0,3267.32,13069.28, Net Banking
+1634,2024-07-26,  Anaya Reddy  , West,stationery,Ball Pen Set,6.0,3036.85,18221.1,net banking
+1471,2024-01-12,Isha Verma,south, Electronics,LED Monitor,1.0,3619.61,3619.61,Net Banking
+1558,2024-06-16,Aarav Menon, West,groceries,Sugar 1kg,4.0,1117.27,4469.08,net banking
+1724,2024-09-26,Anaya Singh,East,stationery,Ball Pen Set,8.0,3038.59,24308.72,CASH
+1294,16-04-2024,Rahul Nair, North,Clothing,Denim Jeans,9.0,1701.35,15312.15,credit card
+1773,2024-02-25,Meera Gupta, West,Furniture,Office Chair,3.0,119.05,357.15,Credit Card
+1415,2024-08-01,Aarav Iyer, West,stationery,File Folder,7.0,132.55,927.85,CREDIT CARD
+2086,,Rahul Kumar, South ,clothing,Sports Shoes,1.0,4961.63,4961.63,credit card
+2186,2024-06-28,Aditya Sharma,North ,Furniture,Bed Frame,3.0,319.33,957.99,Credit Card
+1165,2024-03-05,Meera Patel,South,Stationery,Stapler,5.0,4179.8,20899.0,Debit Card
+1121,2024-04-12,Divya Nair,north,stationery,Notebook Pack,2.0,4888.46,9776.92,upi
+1906,2024-05-31,Aarav Rao,North,clothing,Formal Shirt,2.0,1128.63,2257.26,upi
+1697,2024-05-01,Divya Kumar,EAST,Stationery,Sketch Pens,3.0,3401.03,,Net Banking
+1283,2024-03-19,Priya Nair,NORTH,furniture,Bed Frame,7.0,,7245.07,Net Banking
+1365,2024-04-15,Aditya Iyer, West,Stationery,Ball Pen Set,1.0,3498.64,3498.64,Cash
+1747,2024-05-28,Neha Nair,east,stationery,Stapler,2.0,2821.28,5642.56,CREDIT CARD
+1311,2024-10-21,Divya Rao,West,ELECTRONICS,LED Monitor,4.0,744.61,2978.44,Credit Card
+1511,2024-06-16,Priya Kumar,East,Groceries,Wheat Flour 5kg,6.0,1825.37,10952.22,cash
+1180,2024-08-17,Divya Gupta, West,Groceries,Cooking Oil 1L,5.0,59.31,296.55,cash
+1912,2024-07-27,Kabir Reddy,north,Furniture,Bed Frame,5.0,1994.29,9971.45,UPI
+1810,2024-08-30,Kabir Gupta,SOUTH,clothing,Formal Shirt,8.0,4807.05,38456.4,Cash
+1821,22-02-2024,Priya Rao,,Groceries,Cooking Oil 1L,3.0,2288.76,6866.28,upi
+1070,2024-02-11,Karan Iyer,South,Clothing,Formal Shirt,4.0,3980.42,15921.68,cash
+1784,19-05-2024,Meera Iyer, North,clothing,Denim Jeans,1.0,1326.8,1326.8,Net Banking
+1098,2024-06-18,Karan Iyer, West,Stationery,Ball Pen Set,2.0,155.28,310.56,
+1524,2024-08-17,  Rahul Gupta  ,SOUTH,FURNITURE,Sofa Set,8.0,1748.11,13984.88,debit card
+2182,2024-08-19,Vivaan Iyer,SOUTH,furniture,Bookshelf,6.0,,9700.86,CASH
+2098,2024-07-13,Karan Menon,SOUTH,ELECTRONICS,LED Monitor,1.0,4366.55,4366.55,cash
+1805,2024-05-08,Arjun Patel,south,electronics,Wireless Mouse,2.0,575.16,1150.32,upi
+1816,2024-08-31,Arjun Sharma, West,Groceries,Sugar 1kg,8.0,1812.04,14496.32,CASH
+1124,2024-01-12,Vivaan Nair,,Electronics,LED Monitor,7.0,3268.96,22882.72,CASH
+1864,2024-02-07,Divya Reddy,east,GROCERIES,Tea Powder 250g,3.0,4948.12,,Cash
+1059,2024-10-20,Rahul Verma,East, Clothing ,Formal Shirt,3.0,2015.96,6047.88,UPI
+2171,25-09-2024,Meera Singh,EAST,Groceries,Wheat Flour 5kg,8.0,2473.74,19789.92, Net Banking
+1364,2024-01-04,Rahul Joshi,south,stationery,Stapler,7.0,2527.36,17691.52,Debit Card
+1998,2024-08-17,Isha Sharma,east,stationery,Sketch Pens,2.0,3822.25,7644.5,debit card
+1266,2024-04-08,Rohan Iyer,west,electronics,USB Cable,1.0,2249.61,2249.61,UPI
+1834,2024-05-20,Karan Joshi,south, Clothing ,Cotton T-Shirt,4.0,3649.17,14596.68,credit card
+2104,2024-02-01,Neha Sharma, North, Stationery,Notebook Pack,8.0,694.46,5555.68,Debit Card
+1249,2024-08-03,Rahul Verma,east,GROCERIES,Tea Powder 250g,8.0,3275.62,26204.96,net banking
+1381,07-10-2024,Sneha Joshi, South ,Furniture,Bed Frame,8.0,1652.91,13223.28,upi
+1605,2024-04-22,Sneha Reddy,EAST, Electronics,Laptop Stand,1.0,4743.58,4743.58,cash
+2131,2024-08-29,Karan Verma,EAST,ELECTRONICS,LED Monitor,6.0,0.0,12270.18,debit card
+2100,2024-09-05,Rahul Singh,West,groceries,Sugar 1kg,5.0,,19389.4,Debit Card
+1551,2024-08-03,Sneha Rao, North,electronics,Bluetooth Speaker,2.0,2951.87,5903.74,Debit Card
+1148,29-08-2024,Priya Rao,SOUTH,furniture,Office Chair,5.0,881.67,4408.35,Cash
+1252,2024-08-17,, North, Stationery,Sketch Pens,1.0,1593.73,,UPI
+1999,2024-03-14,Rahul Reddy, North,FURNITURE,Study Table,8.0,2003.41,16027.28,debit card
+2163,2024-04-20,Rohan Joshi,,FURNITURE,Office Chair,7.0,1564.99,10954.93,credit card
+1213,2024-03-01,Vivaan Sharma,NORTH,clothing,Cotton T-Shirt,6.0,275.96,1655.76,Credit Card
+1441,2024-08-01,  Kabir Reddy  ,South,furniture,Office Chair,6.0,4120.03,24720.18,CREDIT CARD
+2078,2024-01-14,Neha Reddy,north,FURNITURE,Office Chair,3.0,589.41,1768.23,Debit Card
+1565,2024-02-29,Divya Gupta, South ,furniture,Office Chair,7.0,2166.33,15164.31,upi
+2001,2024-07-16,Meera Iyer,West,Electronics,Bluetooth Speaker,7.0,914.76,6403.32,net banking
+1331,2024-09-22,Pooja Nair, West,furniture,Bookshelf,8.0,1552.94,12423.52, Net Banking
+1433,2024-02-28,Priya Nair,West,Stationery,Sketch Pens,7.0,701.85,4912.95,CASH
+1277,2024-03-21,Neha Kumar,East,Electronics,Bluetooth Speaker,2.0,4045.0,8090.0,Net Banking
+1073,2024-09-10,Priya Menon,EAST,FURNITURE,Bookshelf,8.0,2937.79,23502.32,net banking
+2112,2024-04-02,Meera Gupta,NORTH, Electronics,USB Cable,3.0,4229.61,12688.83,upi
+1261,05-07-2024,Pooja Singh,East,Electronics,LED Monitor,9.0,1134.63,10211.67,upi
+1292,2024-10-22,Kabir Verma,south,Electronics,Wireless Mouse,2.0,3677.03,7354.06, Net Banking
+1902,2024-04-02,Aarav Joshi,West,FURNITURE,Sofa Set,3.0,2303.83,6911.49,Cash
+1449,2024-08-06,Aarav Iyer, North,GROCERIES,Tea Powder 250g,5.0,4305.24,21526.2,Net Banking
+1386,2024-08-30,Rohan Singh, North,Clothing,Formal Shirt,7.0,130.41,912.87,UPI
+2168,2024-01-26,Aditya Reddy,North ,Groceries,Basmati Rice 5kg,6.0,3193.2,19159.2,Cash
+1525,2024-06-03,Rohan Verma,west,GROCERIES,Tea Powder 250g,6.0,2530.15,15180.9,cash
+2097,,Priya Joshi, North,Groceries,Tea Powder 250g,9.0,518.69,4668.21,credit card
+1304,2024-04-02,Rahul Nair,South,Stationery,Ball Pen Set,1.0,2503.73,2503.73,CASH
+1488,2024-04-14,Karan Verma,SOUTH,Clothing,Formal Shirt,4.0,2471.67,9886.68,credit card
+2081,2024-07-08,Pooja Rao,east, Clothing ,Sports Shoes,9.0,1843.03,16587.27,upi
+2172,2024-01-04,Pooja Iyer,North, Electronics,LED Monitor,4.0,676.45,2705.8,CASH
+1941,2024-07-26,Neha Sharma,West,ELECTRONICS,Bluetooth Speaker,8.0,1596.82,12774.56,cash
+1973,2024-10-18,Karan Rao,south,stationery,Ball Pen Set,7.0,4122.61,28858.27,CASH
+1068,2024-07-31,Neha Iyer,NORTH,clothing,Cotton T-Shirt,5.0,4082.14,20410.7,upi
+1020,2024-06-09,Pooja Kumar,South,FURNITURE,Study Table,4.0,1224.38,4897.52,CASH
+1325,2024-10-19,Neha Verma,west,groceries,Wheat Flour 5kg,1.0,1421.21,1421.21,Debit Card
+1055,2024-07-02,Sneha Singh,EAST, Clothing ,Cotton T-Shirt,9.0,4489.1,40401.9,Cash
+1964,2024-06-12,  Neha Kumar  , South ,groceries,Cooking Oil 1L,1.0,2201.31,2201.31,credit card
+1932,2024-09-29,Divya Nair,South,electronics,USB Cable,1.0,779.69,779.69,Credit Card
+2175,2024-08-15,Kabir Reddy, West,Stationery,Sketch Pens,5.0,1115.89,5579.45,Debit Card
+1151,10-03-2024,Meera Sharma,East,Electronics,LED Monitor,9.0,3104.92,27944.28,credit card
+2058,2024-10-04,Aditya Menon,,furniture,Study Table,3.0,0.0,3774.81,UPI
+1744,2024-09-06,  Karan Menon  ,EAST,Clothing,Denim Jeans,7.0,2952.97,20670.79,upi
+1750,2024-01-29,  Pooja Reddy  ,south,stationery,Ball Pen Set,9.0,1188.92,10700.28,Cash
+1756,2024-10-18,Vivaan Reddy, West,clothing,Cotton T-Shirt,3.0,4755.5,14266.5,credit card
+1812,28-01-2024,Kabir Menon,North , Stationery,File Folder,3.0,1612.49,4837.47,net banking
+1662,2024-04-02,Neha Gupta,EAST, Electronics,LED Monitor,1.0,338.46,338.46,UPI
+1256,2024-05-22,Vivaan Menon, West,electronics,Laptop Stand,6.0,1860.12,11160.72,upi
+1935,2024-07-22,Rahul Patel,East,Groceries,Cooking Oil 1L,6.0,1387.73,,CREDIT CARD
+1870,2024-01-05,Sneha Verma,south,Clothing,Winter Jacket,2.0,2338.69,4677.38,
+2158,2024-09-13,Divya Joshi,east,stationery,Notebook Pack,5.0,3490.08,17450.4,CREDIT CARD
+1893,2024-05-29,Pooja Nair,east,furniture,Office Chair,2.0,830.63,1661.26,UPI
+1874,2024-02-22,Vivaan Verma, West,Stationery,File Folder,7.0,999.28,6994.96,CASH
+1614,2024-05-24,Priya Gupta,east, Clothing ,Cotton T-Shirt,6.0,3058.92,18353.52,net banking
+1389,2024-03-29,Anaya Menon, North, Electronics,Bluetooth Speaker,8.0,520.08,4160.64, Net Banking
+1937,2024-08-07,Isha Patel,East,FURNITURE,Bookshelf,3.0,4926.78,14780.34,Net Banking
+1407,2024-09-21,Isha Patel, West,Clothing,Winter Jacket,6.0,344.96,2069.76,upi
+1795,2024-09-18,Kabir Menon,south,Clothing,Denim Jeans,1.0,3001.1,3001.1,Net Banking
+1716,2024-05-15,Sneha Menon, North,Furniture,Study Table,1.0,3778.9,3778.9,Cash
+2024,2024-09-17,Rohan Nair,North, Clothing ,Denim Jeans,3.0,3092.48,9277.44,Credit Card
+2105,2024-10-07,Divya Singh,North,Groceries,Wheat Flour 5kg,7.0,4687.03,32809.21, Net Banking
+1247,28-01-2024,Rohan Nair, South ,groceries,Tea Powder 250g,9.0,2406.04,21654.36,credit card
+1146,2024-06-21,Anaya Singh,West,groceries,Sugar 1kg,7.0,,22456.21,Credit Card
+2166,06-08-2024,Arjun Rao,West, Stationery,Notebook Pack,4.0,2921.87,11687.48,Net Banking
+2149,2024-08-29,Arjun Joshi, West,electronics,USB Cable,7.0,4546.89,31828.23,Net Banking
+1623,2024-03-24,Meera Verma, West,furniture,Study Table,2.0,2629.81,5259.62,credit card
+1104,03-08-2024,Vivaan Sharma,east,Clothing,Denim Jeans,3.0,4088.37,12265.11,debit card
+1461,2024-06-29,Divya Joshi,north,GROCERIES,Cooking Oil 1L,3.0,,,Debit Card
+1487,2024-10-18,Pooja Singh,east,Groceries,Sugar 1kg,9.0,2055.49,18499.41,Debit Card
+2188,2024-10-11,Kabir Iyer,EAST,Furniture,Bookshelf,6.0,,11471.58,credit card
+1091,2024-08-14,Aditya Reddy,south, Stationery,Notebook Pack,4.0,304.56,1218.24,UPI
+1493,19-01-2024,Vivaan Reddy,South, Stationery,Sketch Pens,7.0,97.24,680.68,net banking
+1171,18-02-2024,Arjun Verma,North,Furniture,Bed Frame,4.0,3094.31,12377.24,Credit Card
+1057,2024-09-05,  Arjun Rao  ,NORTH,ELECTRONICS,Bluetooth Speaker,9.0,3454.53,31090.77,Cash
+1405,2024-09-30,Anaya Nair,west,stationery,Ball Pen Set,3.0,986.95,,Net Banking
+1600,2024-06-14,Pooja Iyer,West,furniture,Bed Frame,6.0,2584.84,15509.04,CREDIT CARD
+2016,2024-06-28,Divya Patel,West,Electronics,USB Cable,4.0,2499.05,9996.2,CREDIT CARD
+1098,2024-06-18,Karan Iyer, West,Stationery,Ball Pen Set,2.0,155.28,310.56,
+1827,2024-09-22,Pooja Gupta,South, Clothing ,Denim Jeans,5.0,2651.62,13258.1,Credit Card
+1480,2024-03-30,  Isha Iyer  ,south, Stationery,Ball Pen Set,8.0,2818.13,22545.04,net banking
+1324,2024-04-02,Aditya Sharma, South ,Electronics,LED Monitor,2.0,144.77,289.54,Debit Card
+2124,2024-06-09,Anaya Iyer,East,furniture,Study Table,5.0,2230.58,11152.9,Net Banking
+1099,2024-08-23,Rahul Gupta, North, Clothing ,Winter Jacket,9.0,2924.75,26322.75,Credit Card
+1425,2024-09-28,Priya Sharma,North ,ELECTRONICS,Laptop Stand,3.0,2809.15,8427.45,Debit Card
+1297,2024-07-20,Pooja Gupta,NORTH,Furniture,Office Chair,5.0,3746.54,18732.7, Net Banking
+1738,25-05-2024,Pooja Menon,,Clothing,Sports Shoes,5.0,2030.77,10153.85,Cash
+2180,,Priya Nair,SOUTH, Clothing ,Sports Shoes,6.0,3770.5,22623.0,credit card
+1903,2024-03-11,  Neha Menon  ,EAST,Groceries,Cooking Oil 1L,4.0,,6712.6,UPI
+1602,2024-07-28,Neha Gupta,south,clothing,Denim Jeans,8.0,3932.81,31462.48,credit card
+2000,2024-09-25,Karan Menon,SOUTH,Electronics,Laptop Stand,8.0,2457.73,19661.84,UPI
+1396,2024-04-25,Sneha Nair,North,ELECTRONICS,Laptop Stand,6.0,3159.19,18955.14,net banking
+1427,2024-03-14,Anaya Gupta, West,furniture,Sofa Set,8.0,249.43,1995.44,net banking
+2133,2024-04-24,Rohan Nair,West,FURNITURE,Office Chair,-5.0,2096.41,10482.05,UPI
+2039,2024-08-29,Isha Gupta, West,GROCERIES,Wheat Flour 5kg,4.0,3376.92,13507.68,debit card
+1253,2024-06-10,Aditya Kumar, South ,Clothing,Sports Shoes,5.0,1364.64,6823.2,Cash
+1239,2024-01-13,Vivaan Verma,west,FURNITURE,Study Table,8.0,1511.69,12093.52,UPI
+1845,2024-01-26,Arjun Iyer, South ,stationery,Ball Pen Set,5.0,2878.03,14390.15,upi
+1846,2024-03-02,Rohan Verma,SOUTH,Clothing,Denim Jeans,7.0,2926.18,20483.26,CREDIT CARD
+1555,2024-10-19,Arjun Verma, West, Stationery,Ball Pen Set,8.0,1977.48,15819.84,net banking
+1546,2024-07-22,Aarav Rao, West, Stationery,Sketch Pens,1.0,3589.02,3589.02,
+1251,2024-05-17,Sneha Sharma,SOUTH,stationery,Stapler,3.0,2489.68,7469.04,Debit Card
+1740,2024-08-02,Meera Kumar,EAST,GROCERIES,Basmati Rice 5kg,8.0,2093.91,16751.28,Net Banking
+1965,2024-01-25,Kabir Singh,east,groceries,Basmati Rice 5kg,3.0,3132.0,9396.0,upi
+1199,2024-06-02,Priya Kumar,East,Stationery,Notebook Pack,5.0,4868.61,24343.05,credit card
+1898,2024-06-21,Isha Nair,East,stationery,Stapler,8.0,833.29,6666.32,CASH
+2101,2024-08-25,,north,stationery,Stapler,7.0,4393.52,30754.64,debit card
+1990,2024-08-01,Aarav Nair,east,furniture,Bed Frame,6.0,1081.22,6487.32,Debit Card
+2041,2024-09-02,Aditya Kumar,EAST, Stationery,Notebook Pack,8.0,1662.86,13302.88,cash
+1244,2024-05-26,Aarav Menon,east, Stationery,File Folder,9.0,4221.42,37992.78,CREDIT CARD
+1067,2024-05-16,  Meera Menon  ,SOUTH,Groceries,Sugar 1kg,2.0,947.1,1894.2,net banking
+2200,2024-03-05,Priya Verma,east,Groceries,Sugar 1kg,3.0,4442.09,13326.27,Debit Card
+1934,25-02-2024,Meera Nair,east,clothing,Denim Jeans,6.0,2175.14,13050.84,cash
+1360,2024-08-26,Aditya Menon,EAST, Stationery,File Folder,3.0,430.18,1290.54,cash
+1096,12-04-2024,Karan Iyer, South , Clothing ,Sports Shoes,1.0,3268.33,3268.33,upi
+1120,26-03-2024,Neha Nair,west, Electronics,Wireless Mouse,4.0,1762.78,7051.12,Credit Card
+1604,2024-04-13,Vivaan Verma,east,clothing,Winter Jacket,1.0,364.83,364.83,net banking
+1522,2024-10-07,Karan Sharma,EAST, Clothing ,Formal Shirt,6.0,2962.41,17774.46,upi
+1975,2024-05-21,Aditya Gupta,NORTH, Stationery,Notebook Pack,5.0,4871.45,24357.25,CREDIT CARD
+1666,2024-07-31,Vivaan Menon,EAST,Groceries,Tea Powder 250g,4.0,3949.0,15796.0,CASH
+1362,2024-10-10,Pooja Reddy,west,GROCERIES,Wheat Flour 5kg,2.0,2807.35,5614.7,UPI
+1485,2024-08-13,Rohan Verma,west,groceries,Sugar 1kg,7.0,4709.61,32967.27,CASH
+1312,2024-10-03,Pooja Patel,South,groceries,Tea Powder 250g,4.0,4270.3,17081.2,credit card
+1843,2024-08-13,Kabir Kumar,east,GROCERIES,Sugar 1kg,,4049.43,16197.72,debit card
+1414,2024-06-23,Karan Verma,SOUTH,FURNITURE,Study Table,2.0,3157.34,6314.68,Debit Card
+1032,2024-04-05,  Divya Iyer  ,West,GROCERIES,Cooking Oil 1L,1.0,2719.92,2719.92,debit card
+1766,2024-01-10,Divya Joshi,North ,electronics,Wireless Mouse,6.0,2005.2,12031.2,net banking
+1459,2024-09-30,Meera Rao,east,Stationery,Ball Pen Set,4.0,4586.62,,Net Banking
+1340,2024-01-02,Pooja Patel,North,electronics,LED Monitor,6.0,2178.43,13070.58, Net Banking
+1287,2024-08-20,Aarav Nair,south,Clothing,Formal Shirt,4.0,1285.15,5140.6,Credit Card
+1239,2024-01-13,Vivaan Verma,west,FURNITURE,Study Table,8.0,1511.69,12093.52,UPI
+1950,2024-01-13,Pooja Kumar,East,groceries,Wheat Flour 5kg,2.0,157.16,314.32,upi
+1140,2024-03-29,Meera Nair,east, Clothing ,Sports Shoes,,1656.7,8283.5,CREDIT CARD
+1849,2024-04-20,Meera Singh, South ,Furniture,Sofa Set,5.0,4366.93,21834.65,Debit Card
+2026,2024-07-04,Kabir Reddy,SOUTH, Clothing ,Formal Shirt,6.0,4803.25,28819.5,credit card
+1901,2024-01-06,Isha Verma,EAST, Stationery,File Folder,5.0,2031.76,10158.8,
+1732,2024-03-16,Sneha Gupta, South ,Furniture,Office Chair,3.0,961.89,2885.67,debit card
+1265,2024-05-20,Isha Joshi,NORTH,stationery,Sketch Pens,4.0,1479.98,5919.92, Net Banking
+1275,2024-05-18,Vivaan Kumar, South , Clothing ,Denim Jeans,6.0,1363.36,8180.16,Cash
+2095,2024-08-24,Karan Nair,West,FURNITURE,Office Chair,3.0,3215.15,9645.45,Net Banking
+1445,2024-10-11,Priya Verma,South,ELECTRONICS,LED Monitor,5.0,2696.57,13482.85,CREDIT CARD
+1040,2024-05-25,Kabir Menon,East,Furniture,Sofa Set,9.0,3819.48,34375.32,net banking
+2123,29-08-2024,Priya Singh,east,clothing,Cotton T-Shirt,8.0,168.61,1348.88,UPI
+1022,2024-06-20,Pooja Sharma,East,Clothing,Winter Jacket,5.0,4423.3,22116.5,Credit Card
+1706,2024-03-24,Sneha Reddy,west,stationery,Notebook Pack,3.0,571.06,1713.18,Credit Card
+1518,2024-08-12,Vivaan Patel,east,furniture,Study Table,6.0,2945.92,17675.52,upi
+1355,2024-07-23,Karan Rao,West,Clothing,Winter Jacket,8.0,1516.97,12135.76,upi
+1298,2024-08-21,Anaya Menon,West, Stationery,Notebook Pack,7.0,1311.67,9181.69,upi
+2077,2024-09-27,  Isha Sharma  ,North,GROCERIES,Wheat Flour 5kg,5.0,4051.49,20257.45,Debit Card
+1840,2024-04-18,,east,Stationery,File Folder,1.0,1900.94,1900.94,upi
+1925,2024-07-04,Neha Kumar,West,GROCERIES,Basmati Rice 5kg,2.0,1356.61,2713.22,CASH
+1123,2024-01-07,Neha Menon,south,furniture,Bed Frame,4.0,2787.36,11149.44,upi
+2092,2024-07-31,Aditya Gupta,SOUTH, Electronics,USB Cable,5.0,4525.63,,UPI
+1418,12-08-2024,Kabir Verma,EAST, Clothing ,Formal Shirt,5.0,2385.11,11925.55,Net Banking
+1967,2024-06-05,Neha Verma,east,Groceries,Wheat Flour 5kg,4.0,4079.38,16317.52,CASH
+1158,2024-06-11,Aditya Gupta,,clothing,Winter Jacket,2.0,811.27,1622.54,credit card
+2119,2024-01-27,Kabir Nair,EAST,electronics,LED Monitor,3.0,3774.59,11323.77, Net Banking
+2064,2024-06-16,Rahul Patel,SOUTH,Clothing,Winter Jacket,1.0,2967.41,2967.41,Debit Card
+1190,2024-06-09,Rohan Joshi,EAST,electronics,USB Cable,2.0,3614.04,7228.08,Credit Card
+1590,2024-05-18,Neha Nair, West,Electronics,USB Cable,8.0,157.42,1259.36,
+1761,2024-09-09,Kabir Reddy, West,stationery,File Folder,9.0,3470.21,31231.89,net banking
+2063,2024-09-19,Rahul Singh,north,Groceries,Basmati Rice 5kg,9.0,1909.74,17187.66,CREDIT CARD
+1243,2024-10-20,Vivaan Nair,north, Electronics,Bluetooth Speaker,1.0,,360.31,Debit Card
+1885,2024-08-25,Sneha Patel,West, Electronics,Laptop Stand,7.0,2191.38,15339.66,CASH
+1621,2024-07-02,Rahul Verma, West, Clothing ,Winter Jacket,8.0,2309.25,,Credit Card
+1651,2024-09-02,Aarav Iyer, North, Clothing ,Sports Shoes,1.0,4846.39,,cash
+1504,2024-06-15,Anaya Verma,west,GROCERIES,Cooking Oil 1L,1.0,2867.57,2867.57,cash
+1923,2024-03-20,Kabir Joshi,south,Stationery,File Folder,4.0,546.19,2184.76,
+1160,2024-01-25,Vivaan Reddy, South ,Stationery,Stapler,4.0,445.83,1783.32, Net Banking
+1883,2024-01-04,Arjun Iyer, West,groceries,Cooking Oil 1L,5.0,2585.24,12926.2,Credit Card
+1538,2024-01-02,Aarav Iyer, West,Stationery,Ball Pen Set,3.0,1156.88,3470.64,cash
+1241,2024-02-21,Meera Nair,south,electronics,Bluetooth Speaker,4.0,3428.96,13715.84,upi
+1014,2024-05-05,Pooja Sharma,west,furniture,Study Table,2.0,2678.13,5356.26, Net Banking
+1476,2024-08-13,Kabir Patel,south,FURNITURE,Study Table,9.0,311.08,2799.72,Credit Card
+2192,2024-01-31,Vivaan Patel,West, Clothing ,Sports Shoes,4.0,324.68,1298.72, Net Banking
+1929,2024-07-30,Anaya Singh, West,Clothing,Denim Jeans,7.0,3351.18,23458.26,debit card
+1796,2024-04-08,Arjun Gupta,West,FURNITURE,Sofa Set,4.0,1814.56,7258.24,net banking
+1356,2024-03-16,Karan Reddy,West,FURNITURE,Sofa Set,1.0,2316.75,2316.75,Debit Card
+2059,2024-10-24,Pooja Nair,West,electronics,Bluetooth Speaker,5.0,2193.72,10968.6,debit card
+1335,2024-03-12,Anaya Patel,SOUTH,groceries,Cooking Oil 1L,9.0,3720.93,33488.37,UPI
+1689,2024-01-02,Kabir Menon,north,Stationery,Stapler,8.0,542.51,4340.08,Net Banking
+1185,2024-02-04,Rohan Iyer,North , Electronics,USB Cable,3.0,1915.73,5747.19,Cash
+1824,2024-10-26,Aarav Sharma, South , Stationery,Sketch Pens,4.0,2951.6,11806.4,upi
+2176,2024-04-05,Priya Singh,South, Electronics,Bluetooth Speaker,1.0,0.0,1242.75,debit card
+2002,2024-08-25,Aarav Rao,West,groceries,Tea Powder 250g,3.0,1728.48,5185.44,Credit Card
+1188,2024-07-02,Arjun Reddy,NORTH,Furniture,Office Chair,4.0,3117.51,12470.04,UPI
+1942,2024-04-25,Aarav Verma,North ,ELECTRONICS,Wireless Mouse,,3106.91,,UPI
+1285,2024-03-11,Aarav Joshi,North,GROCERIES,Basmati Rice 5kg,3.0,1066.4,3199.2,cash
+1900,2024-10-05,Karan Gupta,north, Stationery,Sketch Pens,1.0,851.38,851.38,Net Banking
+1166,2024-07-09,Anaya Menon,EAST,Groceries,Basmati Rice 5kg,5.0,4229.57,21147.85,credit card
+1348,2024-05-16,Priya Nair, West,electronics,LED Monitor,8.0,2996.3,23970.4,Debit Card
+1299,2024-10-21,Aarav Rao,South,Stationery,File Folder,1.0,1627.11,1627.11,debit card
+1536,2024-04-16,Sneha Singh, North,Clothing,Cotton T-Shirt,4.0,4208.09,16832.36,cash
+1230,2024-10-01,Meera Rao,West,Groceries,Cooking Oil 1L,5.0,3667.55,18337.75,Credit Card
+1042,2024-10-01,Sneha Joshi,west,electronics,Laptop Stand,6.0,3540.17,21241.02,UPI
+1869,2024-01-01,Sneha Menon,, Clothing ,Winter Jacket,9.0,4525.75,40731.75, Net Banking
+1749,2024-06-11,Aarav Reddy, South ,furniture,Office Chair,6.0,,12225.78,upi
+1358,2024-05-22,Neha Singh,South,Electronics,Laptop Stand,6.0,3821.32,22927.92,CASH
+1447,2024-07-30,Sneha Menon,south,Groceries,Wheat Flour 5kg,3.0,1684.27,5052.81, Net Banking
+1350,2024-06-23,Anaya Rao,north, Clothing ,Winter Jacket,2.0,4287.86,8575.72, Net Banking
+1046,2024-06-26,Meera Rao, West,furniture,Bed Frame,5.0,4873.25,24366.25,Debit Card
+1575,2024-05-18,Kabir Singh,west,clothing,Formal Shirt,5.0,3794.87,,debit card
+1289,2024-05-17,Isha Sharma,north,groceries,Basmati Rice 5kg,4.0,3642.34,14569.36,upi
+1109,2024-06-08,Isha Patel,SOUTH,clothing,Sports Shoes,5.0,3730.37,18651.85,
+1030,23-05-2024,Anaya Rao,East,Stationery,Stapler,3.0,3801.34,11404.02,cash
+1182,2024-05-31,Aarav Iyer, West,Clothing,Winter Jacket,6.0,1088.72,6532.32,cash
+1622,27-09-2024,Meera Menon,east, Clothing ,Formal Shirt,4.0,3635.71,14542.84,Cash
+1635,2024-10-03,Aarav Patel,East,furniture,Study Table,,3014.47,3014.47,Debit Card
+1105,2024-05-02,Arjun Singh,south,groceries,Tea Powder 250g,9.0,0.0,2426.94,
+1061,2024-04-10,,west,FURNITURE,Office Chair,6.0,0.0,27019.5,CASH
+1659,2024-10-07,Arjun Joshi,east,GROCERIES,Tea Powder 250g,9.0,795.52,7159.68,UPI
+2108,2024-10-01,Divya Patel,North ,stationery,Stapler,4.0,2415.49,9661.96,upi
+1491,13-07-2024,Aditya Menon,east,Furniture,Office Chair,6.0,3461.15,20766.9,net banking
+1316,2024-01-28,Anaya Sharma,North ,Groceries,Cooking Oil 1L,8.0,204.19,1633.52,upi
+1382,2024-02-10,Kabir Menon,West,stationery,Notebook Pack,2.0,958.09,1916.18,debit card
+1423,2024-08-23,Isha Sharma,north,Clothing,Cotton T-Shirt,8.0,1271.94,10175.52,
+2079,2024-06-05,Meera Singh, West,Groceries,Tea Powder 250g,5.0,,22519.05,Cash
+1446,05-03-2024,Sneha Singh, West, Clothing ,Winter Jacket,6.0,1243.77,7462.62,CASH
+1664,2024-05-17,Aditya Joshi,north,GROCERIES,Sugar 1kg,5.0,4186.08,20930.4,credit card
+2025,2024-04-01,Isha Kumar,EAST, Clothing ,Sports Shoes,1.0,2976.65,2976.65,CASH
+1780,2024-04-16,Arjun Rao,South, Clothing ,Cotton T-Shirt,7.0,111.51,, Net Banking
+1627,2024-02-25,Pooja Rao, South ,GROCERIES,Cooking Oil 1L,2.0,1557.39,3114.78,Debit Card
+2113,2024-03-27,Rohan Menon,East,FURNITURE,Bed Frame,1.0,1021.27,1021.27,Net Banking
+2102,2024-06-01,Aarav Verma,East,furniture,Study Table,8.0,110.84,, Net Banking
+1269,2024-06-02,Karan Patel, North, Clothing ,Formal Shirt,8.0,,,upi
+1930,2024-04-23,Rahul Verma,West,Furniture,Bed Frame,2.0,4665.83,9331.66, Net Banking
+2148,2024-01-31,Karan Iyer,EAST,GROCERIES,Basmati Rice 5kg,9.0,1782.49,16042.41,Debit Card
+2120,2024-09-15,Neha Menon,SOUTH, Clothing ,Formal Shirt,9.0,1197.63,10778.67,cash
+1012,2024-04-25,Neha Kumar,NORTH,Electronics,Wireless Mouse,9.0,1558.67,14028.03,cash
+1115,2024-03-24,Aditya Gupta,North ,GROCERIES,Sugar 1kg,,3812.47,22874.82, Net Banking
+1844,2024-04-15,Arjun Reddy,South,furniture,Study Table,2.0,581.89,1163.78,Cash
+1353,2024-05-17,Meera Verma, South ,GROCERIES,Wheat Flour 5kg,9.0,4716.16,42445.44,CASH
+2136,2024-08-30,  Isha Iyer  ,North ,clothing,Winter Jacket,8.0,3193.37,25546.96,debit card
+1774,2024-06-24,  Arjun Reddy  ,South,Clothing,Sports Shoes,3.0,216.57,649.71,Net Banking
+1691,16-04-2024,Pooja Joshi,south,clothing,Cotton T-Shirt,3.0,686.47,2059.41, Net Banking
+1791,2024-05-23,Meera Sharma,South,ELECTRONICS,Wireless Mouse,8.0,3727.35,,Cash
+1532,2024-02-04,Aarav Singh, South ,GROCERIES,Tea Powder 250g,8.0,2528.07,20224.56,Net Banking
+1868,2024-06-07,Priya Sharma,West,clothing,Winter Jacket,5.0,4240.35,21201.75,credit card
+1170,2024-08-15,Rohan Singh,NORTH, Clothing ,Cotton T-Shirt,4.0,3884.53,15538.12,UPI
+1240,2024-08-20,Karan Sharma,EAST,Clothing,Sports Shoes,5.0,216.66,1083.3, Net Banking
+2185,2024-08-22,Isha Gupta,east,Clothing,Denim Jeans,8.0,197.51,1580.08,Net Banking
+1074,2024-06-19,Aditya Singh,North ,Stationery,Ball Pen Set,4.0,,18391.28,CREDIT CARD
+2087,2024-01-09,  Rahul Verma  ,SOUTH,Electronics,USB Cable,4.0,1447.03,5788.12,credit card
+1762,2024-07-05,Sneha Menon,north,Furniture,Office Chair,9.0,1245.93,11213.37,debit card
+1741,20-02-2024,Kabir Reddy,South,electronics,Laptop Stand,1.0,1340.3,1340.3, Net Banking
+1751,2024-08-08,Divya Kumar,, Clothing ,Winter Jacket,-9.0,3982.2,35839.8,cash
+1742,2024-03-19,Anaya Singh,NORTH,GROCERIES,Sugar 1kg,6.0,2253.28,13519.68,Net Banking
+1831,2024-01-09,Karan Reddy,East,FURNITURE,Bookshelf,-9.0,306.82,2761.38,UPI
+1048,2024-10-15,Karan Singh,North,FURNITURE,Bookshelf,6.0,4062.24,24373.44,Net Banking
+1763,2024-03-10,Vivaan Reddy,East, Clothing ,Winter Jacket,5.0,2426.45,12132.25,Debit Card
+1592,2024-09-18,Rohan Rao,South,Stationery,Stapler,8.0,3553.38,28427.04,Net Banking
+1808,2024-05-11,Pooja Gupta,west,Furniture,Bookshelf,9.0,2704.15,24337.35, Net Banking
+2084,2024-08-25,Vivaan Menon,North ,furniture,Bed Frame,2.0,3822.44,7644.88,UPI
+1506,2024-06-07,  Kabir Nair  ,West,electronics,LED Monitor,,641.68,4491.76,Debit Card
+2045,2024-09-18,Divya Rao,north,Clothing,Cotton T-Shirt,8.0,1392.19,11137.52,debit card
+1653,2024-10-07,  Aarav Singh  ,SOUTH,Electronics,USB Cable,,4220.55,,UPI
+1193,18-02-2024,Pooja Iyer,south,GROCERIES,Wheat Flour 5kg,7.0,4367.07,30569.49,cash
+1680,2024-10-18,Neha Rao,south,stationery,Sketch Pens,2.0,779.89,1559.78,upi
+1245,2024-08-05,Divya Patel,North,GROCERIES,Wheat Flour 5kg,,4654.35,4654.35,
+1060,13-01-2024,Arjun Sharma,,ELECTRONICS,Bluetooth Speaker,4.0,,9584.6,UPI
+1610,2024-01-15,Aditya Verma,EAST,GROCERIES,Cooking Oil 1L,9.0,820.68,7386.12,Cash
+1177,,Divya Singh,EAST, Electronics,Laptop Stand,5.0,4413.18,22065.9,
+1450,2024-09-29,Pooja Menon, West,Groceries,Basmati Rice 5kg,9.0,4024.76,36222.84,Debit Card
+1056,2024-06-18,Vivaan Joshi,North,Clothing,Formal Shirt,6.0,489.08,2934.48,Net Banking
+1920,18-09-2024,Aarav Kumar,North,Stationery,Stapler,4.0,4892.71,19570.84,credit card
+1655,2024-05-12,Kabir Sharma,North ,ELECTRONICS,USB Cable,7.0,3465.63,24259.41,CASH
+2093,2024-09-13,  Aarav Sharma  ,west, Stationery,Sketch Pens,8.0,865.04,6920.32,cash
+2193,2024-10-26,  Neha Reddy  ,south,electronics,USB Cable,9.0,4995.1,44955.9,
+2148,2024-01-31,Karan Iyer,EAST,GROCERIES,Basmati Rice 5kg,9.0,1782.49,16042.41,Debit Card
+2060,2024-09-30,Kabir Sharma,South,Furniture,Bed Frame,6.0,3458.71,20752.26,debit card
+1642,2024-08-28,Isha Iyer,EAST,groceries,Cooking Oil 1L,6.0,1668.68,10012.08,Credit Card

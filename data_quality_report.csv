@@ -1,0 +1,12 @@
+Column,Missing Before,Missing After,Data Type Before,Data Type After
+CustomerName,37,0,str,str
+OrderDate,25,24,str,datetime64[us]
+OrderID,0,0,int64,int64
+PaymentMethod,39,0,str,str
+Product,0,0,str,str
+ProductCategory,0,0,str,str
+Quantity,37,0,float64,float64
+Region,51,0,str,str
+TotalAmount,61,0,float64,float64
+UnitPrice,36,0,float64,float64
+Duplicate Rows,60,0,,

@@ -1,0 +1,15 @@
+Metric,Value
+Original Rows,1260
+Final Rows,1200
+Rows Removed (Duplicates),60
+Missing Values Before (total),286
+Missing Values After (total),24
+Columns Before,10
+Columns After,10
+---- Key Statistics ----,
+Total Revenue,14674696.43
+Average Order Value,12228.91
+Total Transactions,1200
+Top Region by Revenue,East
+Top Product Category by Revenue,Electronics
+Most Used Payment Method,Credit Card
